@@ -11,7 +11,7 @@ Biogears requires the following libraries to compile.  The specific versions lis
 |  log4cpp | 1.1.3  |  2016-08-02 | [tar.gz](https://sourceforge.net/projects/log4cpp/files/log4cpp-1.1.x%20%28new%29/log4cpp-1.1/log4cpp-1.1.3.tar.gz/download)  |
 |  xerces-c |   3.2.1 | 2010-04-21 | [zip](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.zip) [tar.gz](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz)  |
 |  xsd | 4.0  |  2014-07-22 | [zip](https://www.codesynthesis.com/download/xsd/4.0/windows/i686/xsd-4.0.0-i686-windows.zip) [tar.gz](https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2)  |
-|dirent.h  | toronkko/dirent | | [source](https://raw.githubusercontent.com/tronkko/dirent/master/include/dirent.h)
+|dirent.h  | [toronkko/dirent](https://github.com/tronkko/dirent/) | | [source](https://raw.githubusercontent.com/tronkko/dirent/master/include/dirent.h)
 
 ### Platforms
 Biogears is tested on the following platforms.
