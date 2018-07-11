@@ -125,14 +125,6 @@ XSD is shipped as compiled binaries. Biogears requires a working xsd compiler fo
 **Building Biogears Core**
 Biogears is a source based distribution.  You can pull it from [github](https://github.com/biogearsengine/core). Assuming you want to store your source tree in D:\development\biogears
 
-```
-D:
-cd D:\development\biogears
-git clone https://github.com/BioGearsEngine/core.git .
-mkdir build
-cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_ROOT_PATH=D:\development\biogears\external -DARA_Biogears_BUILD_JAVATOOLS=OFF -DARA_Biogears_BUILD_HOWTOS=OFF ..
-```
-
 **Using Biogears Core Scenario Driver**
 Pull the code from [github](https://github.com/BioGearsEngine/core.git).   
 ```
