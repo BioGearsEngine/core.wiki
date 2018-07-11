@@ -63,7 +63,7 @@ Eigen uses CMake as a build system and is a header only library so installation 
 |EIGEN_TEST_NOQT|ON| Disables testing Eigen using a QT Harness"
 |CMAKE_INSTALL_PREFIX|D:\development\biogears\external|  Destination of libs after installation|
 
-Open a  *x64 Native Tools Command Prompt* browse to your eigen source code
+Open a  *x64 Native Tools Command Prompt* browse to your eigen source code to enter the following prompt line by line
 ```
   cd <Eigen Source Code>
   mkdir build
