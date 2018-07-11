@@ -68,7 +68,8 @@ Open a  *x64 Native Tools Command Prompt* browse to your eigen source code
   cd <Eigen Source Code>
   mkdir build
   cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DBUILD_TESTING=OFF -DEIGEN_TEST_NOQT=ON -DCMAKE_INSTALL_PREFIX=D:\development\biogears\external
+  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:\biogears\external
+  cmake .. -G "Visual Studio 15 2017 Win64" -DBUILD_TESTING=OFF -DEIGEN_TEST_NOQT=ON 
   cmake --build . --config Release 
   cmake --build . --config Release --target install
 ```  
