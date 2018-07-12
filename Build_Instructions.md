@@ -31,6 +31,22 @@ Biogears is tested on the following platforms.
 |ARA_Biogears_BUILD_HOWTOS| Toggle the building of SDK Examples | ON/OFF |
 
 It should be noted that the backslash '/' character is often used as an escape character in most shells. For this reason CMake prefers to receive all paths even on windows with foward-slashes '/'  In these examples all paths are written as backslashes, but you may want to write them with fowardslashes to avoid any complications.
+
+# System Requirements
+Biogears is a fairly large code base. We are always working on ways to optimize the code both in terms of performance and compilation time, but just by the nature of the beast you should use a very modern machine to compile it.  Using parallel compilation of 8 cores compilation can be as low as ten minutes, but compilation with a single core can take hours.  Additionally, the codebase encourages function interlining which can require a great deal of memory to process. Parallel builds using GCC Regularlly require near 8GB of ram so be prepared. We suggest the following minimum requirements. 
+
+<table>
+<tr><h>Part</th><th>Suggestion</th></tr>
+<tr><th colspan=2 align="center" >Building Specs</th></tr>
+<tr><td>CPU</td><td>Intel i7 or Ryzen 5</td></tr>
+<tr><td>Memory</td><td>8GBs</td></tr>
+<tr><td>Disk Space</td><td>2GBs</td></tr>
+<tr><th colspan=2 align="center">Running Specs</th></tr>
+<tr><td>CPU</td><td>Intel i3 or Ryzen 3</td></tr>
+<tr><td>Memory</td><td>1GBS</td></tr>
+<tr><td>Disk Space</td><td>10GBs</td></tr>
+</table>
+
 ## Windows
 * ### [[Visual Studio 2015 ]]
 * ### [[Visual Studio 2015 Win64]]
