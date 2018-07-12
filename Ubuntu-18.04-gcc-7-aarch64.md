@@ -1,4 +1,4 @@
-
+## System Dependencies 
 These instructions depend on  having completed the x86_64 dependency list. 
 
 |package|
@@ -10,9 +10,12 @@ These instructions depend on  having completed the x86_64 dependency list.
   sudo apt-get install g++-aarch64-linux-gnu
 ```
 
+## External Libraries
+Each entry in this list is written as though you are starting from your home directory or a common development folder. for instance /opt/biogears/sources/
+
 *Building eigen*
 
-From your home or development directory do the following
+
 ```
 wget http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz
 tar -xf 3.3.4.tar.gz
