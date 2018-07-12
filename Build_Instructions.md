@@ -154,3 +154,4 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 
 ### [[Ubuntu 18.04 gcc-7 x86_64]]
 
+### [[Ubuntu 18.04 gcc-7 aarch64 ]]
