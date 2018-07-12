@@ -2,7 +2,7 @@ Building on Windows requires installation of the following packages
 
 | Package | URL  |
 |---|---|
-|Visual Studio 2017| [Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) 
+|Visual Studio 2015| [Community](https://go.microsoft.com/fwlink/?LinkId=532606&clcid=0x409) 
 |CMake 3.12| https://cmake.org/files/v3.12/cmake-3.12.0-rc3-win64-x64.msi|
 
 *Installing Visual Studio*
