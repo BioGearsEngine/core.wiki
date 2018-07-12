@@ -11,7 +11,7 @@ BioGears requires the following libraries to compile.  The specific versions lis
 |  log4cpp | 1.1.4  |  2018-07-12 | [zip](https://github.com/StevenAWhite/log4cpp/archive/master.zip)  |
 |  xerces-c |   3.2.1 | 2010-04-21 | [zip](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.zip) [tar.gz](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz)  |
 |  xsd | 4.0  |  2014-07-22 | [zip](https://www.codesynthesis.com/download/xsd/4.0/windows/i686/xsd-4.0.0-i686-windows.zip) [tar.gz](https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2)  |
-|dirent.h  | [toronkko/dirent](https://github.com/tronkko/dirent/) | | [source](https://raw.githubusercontent.com/tronkko/dirent/master/include/dirent.h)
+|dirent.h  | [toronkko/dirent](https://github.com/tronkko/dirent/) | | [zip](https://github.com/StevenAWhite/dirent/archive/master.zip)
 
 ### Platforms
 Biogears is tested on the following platforms.
@@ -113,7 +113,20 @@ Also a CMake project fairly easy to build.
 ```  
 *Installing dirent.h*
 
-For legacy purposes Biogears depends on dirent.h a non portable system header.  A port is available for Windows on github.  Until this requirement is removed in a future effort please place this header with in the INCLUDE_PATH of your build tools. In these examples you would simply download the [source](https://raw.githubusercontent.com/tronkko/dirent/master/include/dirent.h) to C:/biogears/external
+CMake one more time.
+
+| Variable | Value  | Note
+|---|---|---|
+|CMAKE_INSTALL_PREFIX|C:/biogears/external|  Destination of libs after installation|
+
+```
+  cd <Source Code>
+  mkdir build
+  cd build
+  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/external
+  cmake --build . --config Release 
+  cmake --build . --config Release --target install
+```  
 
 *Installing XSD*
 
