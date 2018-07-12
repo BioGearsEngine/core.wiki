@@ -7,7 +7,7 @@ These instructions depend on  having completed the x86_64 dependency list.
 |g++-arm-linux-gnuabihf|
 
 ```
-  sudo apt-get install g++-arm-linux-gnu
+  sudo apt-get install g++-arm-linux-gnueabihf
 ```
 ## Cross compiling in CMake
 Cross compiling in CMake is fairly simple.  Most problems can be solved by making a short toolchain file which is handed to cmake on the first pass of configuration. If you forget this toolchain file you will need to delete the build directory and start from over.  The contents of our example toolchain file are below
