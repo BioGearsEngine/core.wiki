@@ -43,7 +43,7 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 <tr><td>Disk Space</td><td>2GBs</td></tr>
 <tr><th colspan=2 align="center">Running Specs</th></tr>
 <tr><td>CPU</td><td>Intel i3 or Ryzen 3</td></tr>
-<tr><td>Memory</td><td>1GBS</td></tr>
+<tr><td>Memory</td><td> 10 MBs</td></tr>
 <tr><td>Disk Space</td><td>10GBs</td></tr>
 </table>
 
