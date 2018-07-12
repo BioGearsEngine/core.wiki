@@ -36,7 +36,7 @@ It should be noted that the backslash '/' character is often used as an escape c
 Biogears is a fairly large code base. We are always working on ways to optimize the code both in terms of performance and compilation time, but just by the nature of the beast you should use a very modern machine to compile it.  Using parallel compilation of 8 cores compilation can be as low as ten minutes, but compilation with a single core can take hours.  Additionally, the codebase encourages function interlining which can require a great deal of memory to process. Parallel builds using GCC Regularlly require near 8GB of ram so be prepared. We suggest the following minimum requirements. 
 
 <table>
-<tr><h>Part</th><th>Suggestion</th></tr>
+<tr><th>Part</th><th>Suggestion</th></tr>
 <tr><th colspan=2 align="center" >Building Specs</th></tr>
 <tr><td>CPU</td><td>Intel i7 or Ryzen 5</td></tr>
 <tr><td>Memory</td><td>8GBs</td></tr>
