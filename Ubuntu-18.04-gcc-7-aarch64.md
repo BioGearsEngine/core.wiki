@@ -33,12 +33,12 @@ set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
 
 Based on your aarch64 target you may need to modify the march flags. Toolchains files are very specific to your exact development board, sysroot, and cross compilers. Feel free to adjust yours accordingly.  This example targets a ARMv8-A bord like a Cortex-A57
 
+for all examples bellow  we will assume you have named your toolchain file aarch64-linux-gnu-gcc-7 and placed in in /opt/biogears/toolchains/.  You can however place this file anywhere you want named anything you prefer, you will simply need to adjust your cmake commands accordingly.
 
 ## External Libraries
 Each entry in this list is written as though you are starting from your home directory or a common development folder. for instance /opt/biogears/sources/
 
 *Building eigen*
-
 
 ```
 wget http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz
