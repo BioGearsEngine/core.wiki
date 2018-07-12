@@ -75,6 +75,13 @@ cp -r bin /opt/biogears/external
 cp -r libxsd/xsd /opt/biogears/external/include/
 ```
 
-_Building Biogears Core_
+__Building Biogears Core__
 
- Biogears is a source based distribution. You can pull it from github. Assuming you want to store your source tree in C:/biogears
+```
+cd /opt/biogears/
+git clone https://github.com/BioGearsEngine/core.git core
+cd core
+mkdir build; cd build
+cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr -DCMAKE_PREFIX_PATH=/opt/biogears/external  -DARA_Biogears_BUILD_JAVATOOLS=OFF -DARA_Biogears_BUILD_HOWTOS=OFF ..
+cmake --build . --config Release --target scenario_driver
+```
