@@ -9,6 +9,30 @@ These instructions depend on  having completed the x86_64 dependency list.
 ```
   sudo apt-get install g++-aarch64-linux-gnu
 ```
+## Cross compiling in CMake
+Cross compiling in CMake is fairly simple.  Most problems can be solved by making a short toolchain file which is handed to cmake on the first pass of configuration. If you forget this toolchain file you will need to delete the build directory and start from over.  The contents of our example toolchain file are below
+
+aarch64-linux-gnu-gcc-7
+```
+# the name of the target operating system
+set(CMAKE_SYSTEM_NAME Linux)
+set(CMAKE_GENERATOR "GNU Makefiles")
+set(CMAKE_SYSTEM_PROCESSOR "armv8-a")
+# which compilers to use for C and C++
+set(CMAKE_C_COMPILER aarch64-linux-gnu-gcc-7)
+set(CMAKE_C_FLAGS "-march=armv8-a+simd  --std=c11 -fPIC")
+set(CMAKE_CXX_COMPILER aarch64-linux-gnu-g++-7)
+set(CMAKE_CXX_FLAGS "-march=armv8-a+simd  --std=c++14 -fPIC")
+
+set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
+set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_INCLUDE ONLY)
+set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
+
+```
+
+Based on your aarch64 target you may need to modify the march flags. Toolchains files are very specific to your exact development board, sysroot, and cross compilers. Feel free to adjust yours accordingly.  This example targets a ARMv8-A bord like a Cortex-A57
+
 
 ## External Libraries
 Each entry in this list is written as though you are starting from your home directory or a common development folder. for instance /opt/biogears/sources/
