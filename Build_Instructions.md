@@ -32,12 +32,15 @@ Biogears is tested on the following platforms.
 
 It should be noted that the backslash '/' character is often used as an escape character in most shells. For this reason CMake prefers to receive all paths even on windows with foward-slashes '/'  In these examples all paths are written as backslashes, but you may want to write them with fowardslashes to avoid any complications.
 ## Windows
-
-### [[Visual Studio 2017 Win64]]
+* ### [[Visual Studio 2015 ]]
+* ### [[Visual Studio 2015 Win64]]
+* ### [[Visual Studio 2017 ]]
+* ### [[Visual Studio 2017 Win64]]
 
 ## Linux
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
 
-### [[Ubuntu 18.04 gcc-7 x86_64]]
-
-### [[Ubuntu 18.04 gcc-7 aarch64 ]]
+* ### [[Ubuntu 18.04 gcc-7 x86_64]]
+* ### [[Ubuntu 18.04 gcc-7 aarch64 ]]
+* ### [[Ubuntu 18.04 gcc-7 armhf]]
+* ### [[Ubuntu 18.04 gcc-7 clang]]
