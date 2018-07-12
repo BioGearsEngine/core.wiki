@@ -91,6 +91,16 @@ cp -r libxsd/xsd /opt/biogears/external_aarch64/include/
 
 __Building Biogears Core__
 
+Cross Compiling Biogears is only slightly different then compiling biogears natively.
+Two variables control where CMake will search for deps. IN our guide for compiling natively to ubuntu 18.04 we assumed you installed your deps /opt/biogears/external so we will assume this is also where the xsd compiler is located for this build.
+
+| Variable | Purpose|
+|---------|--------|
+| CMAKE_PREFIX_PATH | Search for programs that can run on the host machine
+| CMAKE_ROOT_FIND_PATH | Search for libraries and headers for the target machine |
+
+both variables can accept a simi-colon delimited list of locations so if you have a sysroot you need to reference for cross compilation add it to CMAKE_ROOT_FIND_PATH or if you have other host executables to find add those paths to CMAKE_PREFIX_PATH
+
 ```
 cd /opt/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
@@ -98,7 +108,8 @@ cd core
 mkdir build-aarch64; cd build-aarch64
 cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gnu-gcc-7 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
-               -DCMAKE_PREFIX_PATH=/opt/biogears/external_aarch64 \
+               -DCMAKE_PREFIX_PATH=/opt/biogears/external\
+               -DCMAKE_ROOT_FIND_PATH=/opt/biogears/external_aarch64 \
                -DARA_Biogears_BUILD_JAVATOOLS=OFF \
                -DARA_Biogears_BUILD_HOWTOS=OFF \
                ..
