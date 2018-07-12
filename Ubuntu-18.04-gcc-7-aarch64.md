@@ -20,7 +20,7 @@ Each entry in this list is written as though you are starting from your home dir
 wget http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz
 tar -xf 3.3.4.tar.gz
 cd eigen-eigen-5a0156e40feb
-mkdir build ; cd build
+mkdir build-aarch64 ; cd build-aarch64
 cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_aarch64 ..
 ninja install
 ```
@@ -31,7 +31,7 @@ ninja install
 wget https://github.com/StevenAWhite/log4cpp/archive/master.zip
 unzip master.zip
 cd log4cpp-master
-mkdir build ; cd build
+mkdir build-aarch64 ; cd build-aarch64
 cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_aarch64 -DCMAKE_BUILD_TYPE=Release ..
 ninja install
 ```
@@ -42,7 +42,7 @@ ninja install
 wget http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz
 tar -xf xerces-c-3.2.1.tar.gz
 cd xerces-c-3.2.1
-mkdir build ; cd build
+mkdir build-aarch64 ; cd build-aarch64
 cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_aarch64 -DCMAKE_BUILD_TYPE=Release ..
 ninja install
 ```
@@ -62,7 +62,7 @@ __Building Biogears Core__
 cd /opt/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
-mkdir build; cd build
+mkdir build-aarch64; cd build-aarch64
 cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr -DCMAKE_PREFIX_PATH=/opt/biogears/external_aarch64  -DARA_Biogears_BUILD_JAVATOOLS=OFF -DARA_Biogears_BUILD_HOWTOS=OFF ..
 cmake --build . --config Release --target scenario_driver
 ```
