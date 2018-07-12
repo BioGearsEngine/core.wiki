@@ -108,7 +108,7 @@ cd core
 mkdir build-aarch64; cd build-aarch64
 cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gnu-gcc-7 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
-               -DCMAKE_PREFIX_PATH=/opt/biogears/external\
+               -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_ROOT_FIND_PATH=/opt/biogears/external_aarch64 \
                -DARA_Biogears_BUILD_JAVATOOLS=OFF \
                -DARA_Biogears_BUILD_HOWTOS=OFF \
