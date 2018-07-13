@@ -1,3 +1,6 @@
+## Warning 
+Currently the armhf has an error during linkiing with no known work around. Biogears is perusing the root cause to determine if a workaround exist.
+
 ## System Dependencies 
 These instructions depend on  having completed the x86_64 dependency list. 
 
