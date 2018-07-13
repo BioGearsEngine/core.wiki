@@ -1,0 +1,68 @@
+These instructions depend on the following packages
+
+|package|
+|----|
+|build-essential|
+|g++|
+|git|
+|ninja-build|
+|libncurses5-dev|
+|libeigen3-dev|
+|liblog4cpp5-dev|
+|libxerces-c-dev|
+
+
+```
+  sudo apt-get install git
+  sudo apt-get install ninja-build
+  sudo apt-get install libncurses5-dev
+  sudo apt-get install build-essential
+  sudo apt-get install g++
+  sudo apt-get install automake
+  sudo apt-get install libeigen3-dev
+  sudo apt-get install liblog4cpp5-dev
+  sudo apt-get install libxerces-c-dev
+```
+
+*Installing CMake*
+|Cmake 3.12| [source](https://cmake.org/files/v3.12/cmake-3.12.0-rc3.tar.gz) 
+
+If you do not want to install CMake 3.12 as a global package remember to update your PATH variable to include the installation directory you choose.
+```
+cd ~
+mkdir src
+cd src
+wget https://cmake.org/files/v3.12/cmake-3.12.0-rc3.tar.gz
+tar -xf cmake-3.12.0*.tgz
+cd cmake-3.12.0-rc3
+./bootstrap --parallel 4 --prefix=/usr/local
+make -j4
+sudo make install
+```
+
+*installing eigen*
+  sudo apt-get install libeigen3-dev
+*installing log4cpp*
+  sudo apt-get install liblog4cpp5-dev
+*installing xerces-c*
+  sudo apt-get install libxerces-c-dev
+*installing xsd*
+```
+wget https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd_4.0.0-1_amd64.deb
+sudo dpkg -i xsd_4.0.0-1_amd64.deb
+```
+
+__Building Biogears Core__
+
+```
+cd /opt/biogears/
+git clone https://github.com/BioGearsEngine/core.git core
+cd core
+mkdir build; cd build
+cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
+                 -DARA_Biogears_BUILD_JAVATOOLS=OFF \ 
+                 -DARA_Biogears_BUILD_HOWTOS=OFF \
+                 ..
+
+ninja scenario_driver
+```
