@@ -14,6 +14,11 @@ BioGears high-level objectives
 * Meet the training needs of the military
 * Expand the body of knowledge regarding the use of simulated physiology for medical education
 
-Building Source
+Building from Source
 ======
-[[Build_Instructions]]
+Our new core library has a brand new build system powered by CMake.  You can read how to build BioGears across a number of platforms [[here|Build_Instructions]].
+
+
+Using BioGears
+======
+For information on how to use BioGears once it is built read the following [[article|Using BioGears]]
