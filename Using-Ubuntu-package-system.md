@@ -1,15 +1,14 @@
 These instructions depend on the following packages
 
-|package|
-|----|
-|build-essential|
-|g++|
-|git|
-|ninja-build|
-|libncurses5-dev|
-|libeigen3-dev|
-|liblog4cpp5-dev|
-|libxerces-c-dev|
+**packages**
+1. build-essential
+1. g++
+1. git
+1. ninja-build
+1. libncurses5-dev
+1. libeigen3-dev
+1. liblog4cpp5-dev
+1. libxerces-c-dev
 
 
 ```
@@ -41,11 +40,17 @@ sudo make install
 ```
 
 *installing eigen*
-  sudo apt-get install libeigen3-dev
+
+  ```sudo apt-get install libeigen3-dev```
+
 *installing log4cpp*
-  sudo apt-get install liblog4cpp5-dev
+
+  ```sudo apt-get install liblog4cpp5-dev```
+
 *installing xerces-c*
-  sudo apt-get install libxerces-c-dev
+
+  ```sudo apt-get install libxerces-c-dev```
+
 *installing xsd*
 ```
 wget https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd_4.0.0-1_amd64.deb
