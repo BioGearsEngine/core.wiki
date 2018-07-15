@@ -103,6 +103,7 @@ Two variables control where CMake will search for deps. IN our guide for compili
 |---------|--------|
 | CMAKE_PREFIX_PATH | Search for programs that can run on the host machine
 | CMAKE_FIND_ROOT_PATH | Search for libraries and headers for the target machine |
+| CMAKE_CXX_FLAGS      | Sets extra defines needed to build biogears XSD_NO_EXPORT |
 
 both variables can accept a simi-colon delimited list of locations so if you have a sysroot you need to reference for cross compilation add it to CMAKE_FIND_ROOT_PATH or if you have other host executables to find add those paths to CMAKE_PREFIX_PATH
 
@@ -115,6 +116,7 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnuea
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH=/opt/biogears/external_arm \
+               -DCMAKE_CXX_FLAGS=-DXSD_NO_EXPORT \
                -DARA_Biogears_BUILD_JAVATOOLS=OFF \
                -DARA_Biogears_BUILD_HOWTOS=OFF \
                ..
