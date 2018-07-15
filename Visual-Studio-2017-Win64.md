@@ -15,7 +15,7 @@ Once Visual Studio is installed simply run the MSI installer for CMake 3.11 or h
 
 **Building Dependecies**
 
-It is suggested to gather all your deps in a UNIX style sysroot creating a biogears toolchain.  For these examples we will assume C:/biogears/external is the target location for this toolchain.
+It is suggested to gather all your deps in a UNIX style sysroot creating a biogears toolchain.  Download the packages from the [[Build Instructions]] page and place them in a directory like c:\src
 
 *Building eigen*
 
