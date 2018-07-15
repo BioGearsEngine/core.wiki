@@ -37,6 +37,7 @@ sudo install
 
 From your home or development directory do the following
 ```
+cd ~/src
 wget http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz
 tar -xf 3.3.4.tar.gz
 cd eigen-eigen-5a0156e40feb
@@ -48,6 +49,7 @@ ninja install
 *Building log4cpp*
 
 ```
+cd ~/src
 wget https://github.com/StevenAWhite/log4cpp/archive/master.zip
 unzip master.zip
 cd log4cpp-master
@@ -59,6 +61,7 @@ ninja install
 *Building xerces-c*
 
 ```
+cd ~/src
 wget http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz
 tar -xf xerces-c-3.2.1.tar.gz
 cd xerces-c-3.2.1
@@ -70,6 +73,7 @@ ninja install
 *installing xsd*
 
 ```
+cd ~/src
 wget https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2
 tar -xf xsd-4.0.0-x86_64-linux-nu.tar.bz2
 cp -r bin /opt/biogears/external
