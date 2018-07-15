@@ -75,7 +75,8 @@ ninja install
 ```
 cd ~/src
 wget https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2
-tar -xf xsd-4.0.0-x86_64-linux-nu.tar.bz2
+tar -xf xsd-4.0.0-x86_64-linux-gnu.tar.bz2
+cd xsd-4.0.0-x86_64-linux-gnu
 cp -r bin /opt/biogears/external
 cp -r libxsd/xsd /opt/biogears/external/include/
 ```
