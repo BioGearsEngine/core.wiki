@@ -116,6 +116,7 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnuea
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH=/opt/biogears/external_arm \
+               -DCMAKE_BUILD_TYPE=Release \
                -DCMAKE_CXX_FLAGS=-DXSD_NO_EXPORT \
                -DARA_Biogears_BUILD_JAVATOOLS=OFF \
                -DARA_Biogears_BUILD_HOWTOS=OFF \
