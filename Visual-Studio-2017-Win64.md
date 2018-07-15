@@ -105,7 +105,7 @@ Biogears is a source based distribution.  You can pull it from [github](https://
 **Using Biogears Core Scenario Driver**
 Pull the code from [github](https://github.com/BioGearsEngine/core.git).   
 ```
-cd C:/deveopment/biogears/
+cd C:/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build
