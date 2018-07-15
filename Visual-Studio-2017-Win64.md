@@ -105,11 +105,11 @@ Biogears is a source based distribution.  You can pull it from [github](https://
 **Using Biogears Core Scenario Driver**
 Pull the code from [github](https://github.com/BioGearsEngine/core.git).   
 ```
-cd D:/deveopment/biogears/
+cd C:/deveopment/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=D:/biogears/usr -DCMAKE_PREFIX_PATH=D:/biogears/external  -DARA_Biogears_BUILD_JAVATOOLS=OFF -DARA_Biogears_BUILD_HOWTOS=OFF ..
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  -DARA_Biogears_BUILD_JAVATOOLS=OFF -DARA_Biogears_BUILD_HOWTOS=OFF ..
 cmake --build . --config Release --target scenario_driver
 ```
