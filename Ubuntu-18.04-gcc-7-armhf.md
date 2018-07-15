@@ -1,5 +1,7 @@
 ## Warning 
-Currently the armhf has an error during linkiing with no known work around. Biogears is perusing the root cause to determine if a workaround exist.
+Our current XSD code generation is not compatible with the arm eabi.  The instructions below are for archival purposes, but you will encounter a linker issue due to template specialization resulting in multiple explicit type info across various objects. 
+
+We are working on different methods of code generation which may enable arm eabi compilations in the future. For now we suggest targeting the new aarch64 architecture which is compatible. 
 
 ## System Dependencies 
 These instructions depend on  having completed the x86_64 dependency list. 
