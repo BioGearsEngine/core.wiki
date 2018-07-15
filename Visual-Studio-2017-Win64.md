@@ -94,7 +94,11 @@ CMake one more time.
 
 *Installing XSD*
 
-XSD is shipped as compiled binaries. Biogears requires a working xsd compiler for your host platform and the xsd header folder. Simply unarchive the zip file referenced in the dep section and copy and paste its contents to your sysroot or some other folder for referenc in the next step.
+XSD is shipped as a binary solution. To simplify the install 
+
+* copy xsd-4.0.0-i686-windows/bin to C:/biogears/external 
+* copy xsd-4.0.0-i686-windows/libxsd/xsd C:/biogears/external/include
+
 
 *Dirent.h*
 
