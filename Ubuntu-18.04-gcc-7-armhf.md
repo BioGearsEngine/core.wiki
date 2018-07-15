@@ -22,7 +22,7 @@ arm-linux-gnueabihf-gcc-7
 # the name of the target operating system
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_GENERATOR "GNU Makefiles")
-set(CMAKE_SYSTEM_PROCESSOR "armv8-a")
+set(CMAKE_SYSTEM_PROCESSOR "armv7-a")
 # which compilers to use for C and C++
 set(CMAKE_C_COMPILER arm-linux-gnueabihf-gcc-7)
 set(CMAKE_C_FLAGS "-march=armv8-a+simd  --std=c11 -fPIC")
