@@ -16,7 +16,7 @@ BioGears®  is a C++ based, open source, multi-platform (Windows, Mac, and Linux
 
 # Building from Source
 
-Our new core library has a brand new build system powered by CMake.  You can read how to build BioGears across a number of platforms [[here|Build_Instructions]].
+Our new core library has a brand new build system powered by CMake.  You can read how to build BioGears across a number of platforms [[here|Build Instructions]].
 
 
 # Using BioGears®
