@@ -102,9 +102,9 @@ Two variables control where CMake will search for deps. IN our guide for compili
 | Variable | Purpose|
 |---------|--------|
 | CMAKE_PREFIX_PATH | Search for programs that can run on the host machine
-| CMAKE_ROOT_FIND_PATH | Search for libraries and headers for the target machine |
+| CMAKE_FIND_ROOT_PATH | Search for libraries and headers for the target machine |
 
-both variables can accept a simi-colon delimited list of locations so if you have a sysroot you need to reference for cross compilation add it to CMAKE_ROOT_FIND_PATH or if you have other host executables to find add those paths to CMAKE_PREFIX_PATH
+both variables can accept a simi-colon delimited list of locations so if you have a sysroot you need to reference for cross compilation add it to CMAKE_FIND_ROOT_PATH or if you have other host executables to find add those paths to CMAKE_PREFIX_PATH
 
 ```
 cd /opt/biogears/
@@ -114,7 +114,7 @@ mkdir build-arm; cd build-arm
 cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-7 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
-               -DCMAKE_ROOT_FIND_PATH=/opt/biogears/external_arm \
+               -DCMAKE_FIND_ROOT_PATH=/opt/biogears/external_arm \
                -DARA_Biogears_BUILD_JAVATOOLS=OFF \
                -DARA_Biogears_BUILD_HOWTOS=OFF \
                ..
