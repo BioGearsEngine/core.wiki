@@ -1,8 +1,19 @@
 ## Warning 
-Our current XSD code generation is not compatible with the arm eabi.  The instructions below are for archival purposes, but you will encounter a linker issue due to template specialization resulting in multiple explicit type info across various objects. 
+Due to the specification of the ARM embedded application binary interface (EABI).  ARM is unable to allow an exported template specification to appear in more then one compilation unit. You can find more information at [[1](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=608029)][[2](https://sourceware.org/bugzilla/show_bug.cgi?id=23304)]
 
-We are working on different methods of code generation which may enable arm eabi compilations in the future. For now we suggest targeting the new aarch64 architecture which is compatible. 
+To work around this issue you will need to pass theadditional DEFINE of **XSD_NO_EXPORT** to all compilation units in the BioGears code base. We have patched BioGears to do this automatically if the value of CMAKE_SYSTEM_PROCESSOR is armv7-a. If you are targeting another arm processor format in your CMAKE_TOOLCHAIN_FILE you will need to set the value of CMAKE_C_FLAGS and CMAKE_CXX_FLAGS manually to ensure that XSD_NO_EXPORT is defined. or at the end of your compilation you will see a message like the following.
 
+```
+IntegerList.o:(.data.rel.ro+0x1c): multiple definition of `typeinfo for
+xsd::cxx::tree::simple_type<char, xsd::cxx::tree::type>'
+DoubleList.o:(.data.rel.ro+0x1c): first defined here
+IntegerList.o:(.rodata+0x40): multiple definition of `typeinfo name for
+xsd::cxx::tree::simple_type<char, xsd::cxx::tree::type>'
+DoubleList.o:(.rodata+0x40): first defined here
+collect2: error: ld returned 1 exit status
+Makefile:32: recipe for target 'libbiogears_cdm.so' failed
+make: *** [libbiogears_cdm.so] Error 1
+```
 ## System Dependencies 
 These instructions depend on  having completed the x86_64 dependency list. 
 
@@ -15,7 +26,7 @@ These instructions depend on  having completed the x86_64 dependency list.
   sudo apt-get install g++-arm-linux-gnueabihf
 ```
 ## Cross compiling in CMake
-Cross compiling in CMake is fairly simple.  Most problems can be solved by making a short toolchain file which is handed to cmake on the first pass of configuration. If you forget this toolchain file you will need to delete the build directory and start from over.  The contents of our example toolchain file are below
+Cross compiling in CMake is fairly simple.  Most problems can be solved by making a short toolchain file which is handed to cmake on the first pass of configuration. If you forget this toolchain file you will need to delete the build directory and start from over.  The contents of our example toolchain file are below 
 
 arm-linux-gnueabihf-gcc-7
 ```
