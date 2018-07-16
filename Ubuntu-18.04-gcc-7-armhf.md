@@ -136,5 +136,6 @@ cmake --build . --config Release --target scenario_driver
 ```
 *Remember to optionally pass 
 ```
-
+-DCMAKE_C_FLAGS=-DXSD_NO_EXPORT
+-DCMAKE_CXX_FLAGS=-DXSD_NO_EXPORT
 ```
