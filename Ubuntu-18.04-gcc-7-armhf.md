@@ -134,3 +134,7 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnuea
                ..
 cmake --build . --config Release --target scenario_driver
 ```
+*Remember to optionally pass 
+```
+
+```
