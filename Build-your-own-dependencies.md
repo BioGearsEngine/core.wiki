@@ -1,14 +1,14 @@
 These instructions depend on the following packages
 
-|package|
-|----|
-|build-essential|
-|g++|
-|git|
-|ninja-build|
-|libncurses5-dev|
+1. wget
+1. build-essential
+1. g++
+1. git
+1. ninja-build
+1. libncurses5-dev
 
 ```
+  sudo apt-get install wget
   sudo apt-get install git
   sudo apt-get install ninja-build
   sudo apt-get install libncurses5-dev
