@@ -16,3 +16,14 @@ Right click on scenario_driver again and select "Set as Startup Project." Now, w
 Once settings are correct, apply them and select "OK." Now you can run visual studios and let the scenario play out.
 
 # Running the Plotting Tool
+To run the plotting tool compatible with the BioGears output, open a new command prompt. Using "cd," point the command line at the appropriate folder containing the Scenarios folder (now with results). Note, this should be the same as the working directory previously mentioned (ex: runtime). 
+
+## Plotting a Single Scenario
+Since the plotter uses python, you will have to direct the command line to python followed by the folder of the plotter and finished with the results file you wish to plot. An example of this would be:
+* "python ../../share/python/bg-plotter.py Scenarios/FileFolder/File.csv"
+Once completed, the code should generate a new folder within the designated "FileFolder" containing all the graphs from each physiology data request.
+
+## Plotting a Folder Archive
+Similar to plotting a single scenario's results, plotting a folder will require directing the command line to python and the plotting tool but will also need to identify as recursive and only point to the folder (as opposed to the file name).  An example of this would be:
+* "python ../../share/python/bg-plotter.py -r Scenarios/FileFolder"
+Once completed, the code should generate a new folder for each results file within the designated "FileFolder" containing all the graphs from each physiology data request.
