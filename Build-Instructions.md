@@ -64,3 +64,4 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 ## MacOS 
 This section will cover building BioGears on MacOS using Xcode and brew package manager
 
+* ### [[MacOS 10.13 llvm 9.1 x86_64-apple-darwin17]]
