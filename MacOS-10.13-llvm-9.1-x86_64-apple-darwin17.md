@@ -20,7 +20,7 @@ Now make sure you link the /usr/local/opt folder in your .bash_profile (Note thi
   brew  install log4cpp
   brew  install xerces-c
 ```
-*Installing CMake*
+#Installing CMake
 We will assume that you install cmake through the image provided: 
 
 * Cmake 3.12 -- [package](https://cmake.org/files/v3.12/cmake-3.12.0-Darwin-x86_64.dmg) 
