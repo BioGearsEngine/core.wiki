@@ -41,6 +41,11 @@ We will assume that you install cmake through the image provided:
 
 This will also install the GUI (will help with compilation and debuging)
 
+You can also install through brew: 
+
+```
+  brew install cmake
+```
 
 ## Building BioGears
 For this installation I will assume that you are working in ~/Desktop/biogears directory
