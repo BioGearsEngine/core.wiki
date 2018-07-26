@@ -20,6 +20,20 @@ Now make sure you link the /usr/local/opt folder in your .bash_profile (Note thi
   brew  install log4cpp
   brew  install xerces-c
 ```
+Code synthesis xsd: 
+download prebuild libraries and unzip:
+
+```
+cd ~/
+mkdir biogearsExternal
+cd biogearsExternal
+wget https://www.codesynthesis.com/download/xsd/4.0/macosx/i686/xsd-4.0.0-i686-macosx.tar.bz2
+tar -jxvf archive_name.tar.bz2
+```
+
+Then append your .bash_profile to include ~/xsd-4.0.0-i686-macos/bin
+
+
 ### Installing CMake
 We will assume that you install cmake through the image provided: 
 
@@ -27,4 +41,19 @@ We will assume that you install cmake through the image provided:
 
 This will also install the GUI (will help with compilation and debuging)
 
+
 ## Building BioGears
+For this installation I will assume that you are working in ~/Desktop/biogears directory
+
+```
+cd ~/Desktop/biogears
+git clone https://github.com/BioGearsEngine/core.git core
+cd core
+mkdir build; cd build
+cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
+                 -DCMAKE_PREFIX_PREFIX_PATH='/usr/local/opt;/User/abaird/biogearsExternal/xsd-4.0.0-i686-macosx'
+                 -DARA_Biogears_BUILD_JAVATOOLS=OFF \ 
+                 -DARA_Biogears_BUILD_HOWTOS=OFF \
+                 ..
+
+ninja scenario_driver
