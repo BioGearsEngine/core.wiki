@@ -115,8 +115,8 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-g
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH =/opt/biogears/external_aarch64 \
-               -DARA_Biogears_BUILD_JAVATOOLS=OFF \
-               -DARA_Biogears_BUILD_HOWTOS=OFF \
+               -DBiogears_BUILD_JAVATOOLS=OFF \
+               -DBiogears_BUILD_HOWTOS=OFF \
                ..
 cmake --build . --config Release --target scenario_driver
 ```
