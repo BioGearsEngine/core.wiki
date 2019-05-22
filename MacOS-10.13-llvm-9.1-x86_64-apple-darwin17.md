@@ -57,8 +57,8 @@ cd core
 mkdir build; cd build
 cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                  -DCMAKE_PREFIX_PREFIX_PATH='/usr/local/opt;/User/abaird/biogearsExternal/xsd-4.0.0-i686-macosx'
-                 -DARA_Biogears_BUILD_JAVATOOLS=OFF \ 
-                 -DARA_Biogears_BUILD_HOWTOS=OFF \
+                 -DBiogears_BUILD_JAVATOOLS=OFF \ 
+                 -DBiogears_BUILD_HOWTOS=OFF \
                  ..
 
 ninja scenario_driver
