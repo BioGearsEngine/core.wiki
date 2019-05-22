@@ -27,8 +27,8 @@ Biogears is tested on the following platforms.
 |CMAKE_ROOT_FIND_PATH | Search Path for Cross Patform Purposes | /opt/aarch64-sysroot/ |
 |CMAKE_PREFIX_PATH | Search path for CMake packages | /opt/xerces-c;/opt/xsd;/opt/log4cpp;/opt/xsd |
 |CMAKE_INSTALL_PREFIX| Destination of Biogears libraries | C:/Biogears |
-|ARA_Biogears_BUILD_JAVATOOLS| Toogle building Java Tools| ON/OFF |
-|ARA_Biogears_BUILD_HOWTOS| Toggle the building of SDK Examples | ON/OFF |
+|Biogears_BUILD_JAVATOOLS| Toogle building Java Tools| ON/OFF |
+|Biogears_BUILD_HOWTOS| Toggle the building of SDK Examples | ON/OFF |
 
 It should be noted that the backslash '/' character is often used as an escape character in most shells. For this reason CMake prefers to receive all paths even on windows with foward-slashes '/'  In these examples all paths are written as backslashes, but you may want to write them with fowardslashes to avoid any complications.
 
