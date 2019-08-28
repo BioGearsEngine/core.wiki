@@ -1,2 +1,2 @@
-(HowTos)
-[Scenario Driver]
+[Running Examples](HowTos)
+(Scenario Driver)
