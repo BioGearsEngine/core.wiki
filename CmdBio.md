@@ -3,9 +3,9 @@
 The cmd_bio utility is a helper function that wraps a lot of smaller targets that have been traditionally included in the legacy BioGears build systems. The following table breaks down use cases for cmd_bio.
 
 ```
-  cmd_bio [GENDATA] [GENSTATES] [VERIFY]
+  cmd_bio [GENDATA] [GENSTATES] [VERIFY] [GENTABLES] [VERSION]
           [THREADS N]
-          [VALIDATE] [ [drug|patient|system|validation|all ]...]
+          [VALIDATE] [ [drug|patient|system|all ]...]
           [TEST [cdm bge]...] [SCENARIO [FILE] ]
 ```
 
