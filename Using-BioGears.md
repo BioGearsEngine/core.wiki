@@ -1,12 +1,16 @@
 # Running BioGears 
-This article focuses on running the core components built by the BioGears build system. The BioGears build system consist of several parallel projects which are mostly used for internal testing.  We divide the outputs of the build system in to code generation, shared library, and binary or executable targets.
+This article focuses on running the core components built by the BioGears build system. The BioGears build system consist of several parallel projects which are mostly used for internal testing.  We divide the outputs of the build system in to code generation, shared library, and binary or executable targets.  Each of these target types have different goals based on if you are a developer, integrator, or user of BioGears. 
 
 ## Code Generation
+The Code Generation targets are for users who which to extend BioGears by adding additional types to the CDM. They regenerate all of our serialization files using CodeSynthesis XSD 4.0 based on the contents of ${BioGears_ROOT}/share/xsd/.  After modifying files in this folder they should be rerun before recompiling BioGears.
+
 | Target | Purpose | Notes |
 |--------|---------|---------|
 | xsd_gen_schema__* | Regenerate h,cpp files from share/xsd/*.xsd files | Designed to allow changing of the CDM to be caught by the build system.  will automatically run the first time building and not needed by most users, but useful for the development of new XSD types. One folder for each file in the xsd tree |
 
 ## Libraries
+The first results of BioGears are the libBioGears shared libraries. Most users will be interested in libBioGears and libBiogears_cdm  for integration purposes. These libraries included all the serialization subroutines and the BioGears abstraction and implementation layers.  Along with additional utilities for running BioGears scenarios. Additionally, we are in development of several language hooks for Java,C#, and Python and will be expanding additional libraries in the future. 
+
 | Target | Purpose | Notes |
 |--------|---------|---------|
 | libBioGears    | main biogears shared library   |  Depends on libBioGears_cdm   |
@@ -15,6 +19,7 @@ This article focuses on running the core components built by the BioGears build 
 | libBioGears_jni | Java Runtime layer for libBiogears | **Biogears_BUILD_JAVATOOLS** <br> _Deprecated_ : Was supported for the Java based GUI tool |
 
 ## Programs 
+
 
 | Target | Purpose | Notes |
 |--------|---------|---------|
