@@ -9,7 +9,7 @@ BioGears requires the following libraries to compile.  The specific versions lis
 |---|---|---|---|
 |  eigen | 3.3.4  |  2017-12-29 | [zip](http://bitbucket.org/eigen/eigen/get/3.3.4.zip) [tar.gz](http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz)  |
 |  log4cpp | 1.1.4  |  2018-07-12 | [zip](https://github.com/StevenAWhite/log4cpp/archive/master.zip)  |
-|  xerces-c |   3.2.1 | 2010-04-21 | [zip](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.zip) [tar.gz](http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz)  |
+|  xerces-c |   3.2.1 | 2010-04-21 | [zip](http://apache.mirrors.pair.com//xerces/c/3/sources/xerces-c-3.2.2.zip) [tar.gz](http://apache.mirrors.pair.com//xerces/c/3/sources/xerces-c-3.2.2.tar.gz)  |
 |  xsd | 4.0  |  2014-07-22 | [zip](https://www.codesynthesis.com/download/xsd/4.0/windows/i686/xsd-4.0.0-i686-windows.zip) [tar.gz](https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2)  |
 |dirent.h  | [toronkko/dirent](https://github.com/tronkko/dirent/) | | [zip](https://github.com/StevenAWhite/dirent/archive/master.zip)
 
