@@ -82,3 +82,60 @@ Each build target is stored in a subfolder of the projects folder. THe CMakeList
 That is the complete process for adding a new subproject to BioGears. cmd_bio links against all BioGears libraries so you should be able to use any funciton in the BioGears SDK if you include the appropriate headers. Using these instructions the project will automatically added to the INSTALL and STAGE targets once they are built.  You can add additional dependeincies for your subproject by adding find_package statments to the Requirments section of CMakeLists.txt in your subproject folder.
 
 ### Building against BioGears with CMake
+Now most integrators will want to make their own project as indepdent from BioGears as possible. Using this method it is easy to maintain a clone of BioGears and update it as major release come out indepdent of your own projects code revision system. For this project you would clone and build biogears using the  [instructions](Build-Instructions) avaliable on [this wiki](https://github.com/BioGearsEngine/core/wiki/).  Next update your CMakeCache and set the __CMAKE_INSTALL_PREFIX__ variable
+
+```
+cmake -DCMAKE_INSTALL_PREFIX D:\BioGears\install ..
+cmake --build . --target  install
+```
+
+This will create the following folder struction in D:\BioGears. You can change the value of CMAKE_INSTALL_PREFIX to fit your needs.
+
+```
+|--inlcude    <Header files for biogears>
+|--lib <biogears librariess>
+`--share    <Runtime files and python scripts>
+```
+
+If you have followed the build instructions to this point you should have two directories with libraries in them. _D:\BioGears\install_ and _D:\BioGears\external_.  These directories could be merged if you wish to simplify things to the Include directory or you could install BioGears directly in to external.
+
+Now lets create a new project __VitalSign__ using cmake that will depend on BioGears. To do this you will need to complete the following steps.
+
+1. Create a directory D:\VitalSigns
+2.  Setup an initial folder structure
+    a. `mkdir src`
+    b. `mkdir cmake`
+    c. mkdir build
+3. Optional: Setup a git repository
+    b. `git init  D:\VitalSigns`
+    c.  `cat build/ > .gitignore`
+4. Create an Initial Test Main File src/main.cpp
+```
+   #include <iostream>
+   #include <biogears/version.h>
+   int main(int args, char* argv[]){
+        std::cout << biogears::version_string();
+        std::cout << std::endl;
+        return 0;   
+    }
+   }
+```
+5.  Create a CMakeLists.txt for the project
+```
+cmake_minimum_required(VERSION 3.12)
+project (VitalSigns)
+
+file(GLOB HEADERS "src/*.h")
+file(GLOB SOURCES "src/*.cpp")
+
+find_package(biogears REQUIRED)
+
+add_executable(vitals ${SOURCES} ${HEADERS} Biogears::libbiogears)
+add_dependencies(vitals stage_biogears_schema stage_biogears_data)
+```
+
+6. Setup a build directory and initialize CMake. Based on the installation instructions so far this would look like the following
+
+```
+cmake -DCMAKE_PREFIX_PATH='D:\Biogears\external;D:\BioGears\install' .. 
+```
