@@ -102,13 +102,16 @@ If you have followed the build instructions to this point you should have two di
 Now lets create a new project __VitalSign__ using cmake that will depend on BioGears. To do this you will need to complete the following steps.
 
 1. Create a directory D:\VitalSigns
-2.  Setup an initial folder structure
-    a. `mkdir src`
-    b. `mkdir cmake`
+2.  Setup an initial folder structure 
+
+    a. `mkdir src`    
+    b. `mkdir cmake`    
     c. mkdir build
 3. Optional: Setup a git repository
+    
     b. `git init  D:\VitalSigns`
     c.  `cat build/ > .gitignore`
+
 4. Create an Initial Test Main File src/main.cpp
 ```
    #include <iostream>
