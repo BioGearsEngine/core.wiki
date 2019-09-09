@@ -29,6 +29,13 @@ The first results of BioGears are the libBioGears shared libraries. Most users w
 
 ## Working with BioGears
 
+BioGears is part framework, part SDK, and Platform. Most integrators will be interested in using the libBioGears libraries as a SDK to write third party applications that can benfit from the whole body physiology engine classes included in the libBioGears binaries.  To achive this an integrator can take two appraoches. 
+
+1. Add a subproject to the BioGears CMake system
+2. Create a third party application which depends on BioGears
+
+Both approaches are valid.  The first would be a good place to start if you are new to CMake or are uncomfertable with maintaing your own build system. The second is the more traditional approach for hosting downstream projects which may or which you would want to host in a seprate source repository yand release under your own licesing restrictions. We detail examples of both approaches below.
+
 ### Adding Projects to BioGears
 
 ### Building against BioGears with CMake
