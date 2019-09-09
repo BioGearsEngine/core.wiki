@@ -38,4 +38,47 @@ Both approaches are valid.  The first would be a good place to start if you are 
 
 ### Adding Projects to BioGears
 
+The BioGears build system has the following layout
+```
+core/
+|--cmake    <cmake build scripts>
+|--projects <Build targets>
+|  |-CMakeLists.txt <CMake file which includes sub directories>
+|  |-biogears-common
+|  |-biogears
+|  |-... <other Projects>
+|  `- cmd_bio
+`--share    <Runtime files and python scripts>
+   | -- data  <Runtime files specific to the BioGears release>
+   | --- ...
+   ` --- xsd  <XML Schemal definition files for the cdm format
+```
+
+Each build target is stored in a subfolder of the projects folder. THe CMakeLists.txt file in _projects_ has one `include_subdirectory(dir)` line for each dir in _projects_  Each subdirectory has its own CMakeLists.txt file which are written using basic meta programing techniques avaliable in CMake and are mostly identical.  To create your own new subproject simply use __cmd_bio__ as a template and copy it to a new directyory of your choice then make a few edits to projects/CMakeLists.txt and projects/<New Dir>/CMakeLists.txt and rerun cmake.
+
+#### Example
+ Lets assume you want to create a new subproject called showcase. With the goal of running a few scenario files that showcase features in the BioGears SDK.
+ 
+ 1. Copy cmd_bio/ to showcase/
+ 2. Edit projects/CMakeLists.txt and insert `include_subdirectory(showcase)` around line 160
+```
+154 add_subdirectory(biogears-common)
+155 add_subdirectory(biogears)
+156 add_subdirectory(scenario_driver)
+157 add_subdirectory(test_driver)
+158 add_subdirectory(howto)
+159 add_subdirectory(unit)
+160 add_subdirectory(cmd_bio)
+161 add_subdirectory(showcase)  #Added New Showcase project to CMakleLists
+162 add_subdirectory(circuit_profiler)
+ ```
+ 3. Edit projects/showcase/CMakeLists.txt
+    1. Find and Replace CMD_TOOLS with SHOWCASE 
+    2. Edit line 14 cmd_bio -> showcase
+    3. Edit line 15 bio -> sc
+4. Modify the source files in projects/showcase/src/ as you see fit
+5. Rerun CMake and the project should start building
+
+That is the complete process for adding a new subproject to BioGears. cmd_bio links against all BioGears libraries so you should be able to use any funciton in the BioGears SDK if you include the appropriate headers. Using these instructions the project will automatically added to the INSTALL and STAGE targets once they are built.  You can add additional dependeincies for your subproject by adding find_package statments to the Requirments section of CMakeLists.txt in your subproject folder.
+
 ### Building against BioGears with CMake
