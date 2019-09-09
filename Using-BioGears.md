@@ -26,3 +26,9 @@ The first results of BioGears are the libBioGears shared libraries. Most users w
 | [howto_*](HowTos) | API Examples | **Biogears_BUILD_HOWTOS** <br> Targets automatically created based on folder structure. Each test has an additional control value BUILD_EX_howto-${NAME} example BUILD_EX_howto-Smoke. Which can be used to toggle off sets of unneeded examples and speed up build times.  |
 | [cmd_bio](CmdBio) | Command Line executable for interacting with libBiogears | **Biogears_BUILD_CMD_TOOLS** <br>  Supports multiple ways to run XML scenarios including bulk parallel simulations.  Additionally supports the generation of data files absed on csv components | 
 | [scenario_driver](ScenarioDriver) | Simple EXE to run a single Scenario XML file using libBioGears | **Biogears_BUILD_SCENARIO_DRIVER** |
+
+## Working with BioGears
+
+### Adding Projects to BioGears
+
+### Building against BioGears with CMake
