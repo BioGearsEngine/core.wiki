@@ -128,9 +128,12 @@ project (VitalSigns)
 file(GLOB HEADERS "src/*.h")
 file(GLOB SOURCES "src/*.cpp")
 
-find_package(biogears REQUIRED)
+find_package(Biogears REQUIRED)
+stage_biogears_schema(DESTINATION ${CMAKE_CURRENT_BINARY_DIR} RESULTS_VAR BIOGEARS_SCHEMA_FILES)
+stage_biogears_data(DESTINATION ${CMAKE_CURRENT_BINARY_DIR}   RESULTS_VAR BIOGEARS_DATA_FILES)
 
-add_executable(vitals ${SOURCES} ${HEADERS} Biogears::libbiogears)
+add_executable(vitals ${SOURCES} ${HEADERS})
+target_link_libraries(vitals Biogears::libbiogears)
 add_dependencies(vitals stage_biogears_schema stage_biogears_data)
 ```
 
