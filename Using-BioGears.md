@@ -125,6 +125,7 @@ Now lets create a new project __VitalSign__ using cmake that will depend on BioG
 cmake_minimum_required(VERSION 3.12)
 project (VitalSigns)
 
+
 file(GLOB HEADERS "src/*.h")
 file(GLOB SOURCES "src/*.cpp")
 
@@ -135,6 +136,46 @@ stage_biogears_data(DESTINATION ${CMAKE_CURRENT_BINARY_DIR}   RESULTS_VAR BIOGEA
 add_executable(vitals ${SOURCES} ${HEADERS})
 target_link_libraries(vitals Biogears::libbiogears)
 add_dependencies(vitals stage_biogears_schema stage_biogears_data)
+
+##############################################
+#   Macros to assist in finding runtime dlls
+##############################################
+
+  set(CacheForScript ${CMAKE_BINARY_DIR}/stage_$<CONFIG>_script.cmake )
+  
+  file(GENERATE OUTPUT  ${CacheForScript} 
+    CONTENT "
+    include(BundleUtilities)
+  
+    set(CMAKE_PREFIX_PATH ${CMAKE_PREFIX_PATH})
+
+    foreach(_dir IN LISTS CMAKE_PREFIX_PATH)
+      list(APPEND THIRD_PARTY  \${_dir})
+      list(APPEND THIRD_PARTY_LIB \${_dir}/lib)
+      list(APPEND THIRD_PARTY_BIN \${_dir}/bin)
+    endforeach()
+
+    fixup_bundle(
+	    $<TARGET_FILE:vitals>
+        \"\"
+        \"${THIRD_PARTY_LIB};${THIRD_PARTY_BIN}\"
+	)
+    "
+  )
+
+add_custom_target(STAGE 
+  ${CMAKE_COMMAND} 
+  -DCMAKE_INSTALL_CONFIG_NAME=$<CONFIG> -P ${CMAKE_BINARY_DIR}/stage_$<CONFIG>_script.cmake
+  )
+set_target_properties(STAGE
+    PROPERTIES
+    FOLDER "CMakePredefinedTargets"
+    PROJECT_LABEL "STAGE"
+)
+
+add_dependencies(STAGE vitals)
+
+########################################
 ```
 
 6. Setup a build directory and initialize CMake. Based on the installation instructions so far this would look like the following
