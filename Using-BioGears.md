@@ -1,6 +1,8 @@
 # Running BioGears 
 This article focuses on running the core components built by the BioGears build system. The BioGears build system consist of several parallel projects which are mostly used for internal testing.  We divide the outputs of the build system in to code generation, shared library, and binary or executable targets.  Each of these target types have different goals based on if you are a developer, integrator, or user of BioGears. 
 
+Note that for all use cases you must first create a [runtime directory][Creating a Biogears Runtime Directory]
+
 ## Code Generation
 The Code Generation targets are for users who which to extend BioGears by adding additional types to the CDM. They regenerate all of our serialization files using CodeSynthesis XSD 4.0 based on the contents of ${BioGears_ROOT}/share/xsd/.  After modifying files in this folder they should be rerun before recompiling BioGears.
 
@@ -26,6 +28,7 @@ The first results of BioGears are the libBioGears shared libraries. Most users w
 | [howto_*](HowTos) | API Examples | **Biogears_BUILD_HOWTOS** <br> Targets automatically created based on folder structure. Each test has an additional control value BUILD_EX_howto-${NAME} example BUILD_EX_howto-Smoke. Which can be used to toggle off sets of unneeded examples and speed up build times.  |
 | [cmd_bio](CmdBio) | Command Line executable for interacting with libBiogears | **Biogears_BUILD_CMD_TOOLS** <br>  Supports multiple ways to run XML scenarios including bulk parallel simulations.  Additionally supports the generation of data files absed on csv components | 
 | [scenario_driver](ScenarioDriver) | Simple EXE to run a single Scenario XML file using libBioGears | **Biogears_BUILD_SCENARIO_DRIVER** |
+
 
 ## Working with BioGears
 
