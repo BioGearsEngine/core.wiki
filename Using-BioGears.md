@@ -1,7 +1,7 @@
 # Running BioGears 
 This article focuses on running the core components built by the BioGears build system. The BioGears build system consist of several parallel projects which are mostly used for internal testing.  We divide the outputs of the build system in to code generation, shared library, and binary or executable targets.  Each of these target types have different goals based on if you are a developer, integrator, or user of BioGears. 
 
-Note that for all use cases you must first create a [runtime directory](Creating-a-Biogears-Runtime-Directory.md)
+Note that for all use cases you must first create a [runtime directory](Creating-a-Biogears-Runtime-Directory)
 
 ## Code Generation
 The Code Generation targets are for users who which to extend BioGears by adding additional types to the CDM. They regenerate all of our serialization files using CodeSynthesis XSD 4.0 based on the contents of ${BioGears_ROOT}/share/xsd/.  After modifying files in this folder they should be rerun before recompiling BioGears.
