@@ -161,11 +161,17 @@ BioGears development roadmap includes future enhancements to help the BioGears l
 
 
 ## Scenarios
-Scenario files are optional for running BioGears, but are also our most common execution scenario. A user is free to install the provided Scenarios in `${INSTALL_ROOT}/share/biogears/data/Scenarios` or author there own.  For legacy reasons BioGears utilities almost always assume Scenarios are provided with out an assumed Scenario folder which is appened by the library. 
+Scenario files are optional for running BioGears, but are also our most common execution scenario. A user is free to install the provided Scenarios in `${INSTALL_ROOT}/share/biogears/data/Scenarios` or author there own.  For legacy reasons BioGears utilities almost always assume Scenarios are provided with out an assumed Scenario folder which is append by the library. 
 
 ```
 #Example of running Cynthia.xml
 /usr/local/bin/scenario_driver Combined/Cynthia.xml #This will launch Scenarios/Combined/Cynthia.xml
 /usr/local/bin/scenario_driver Scenarios/Combined/Cynthia.xml #Error could not open Scenarios/Scenarios/Combined/Cynthia.xml
 ```
+
+Our development RoadMap includes using this assumption only as a fall back option, but multiple locations in the libraries still exist which have this legacy behavior. Please keep it in mind when trouble shooting. 
+ 
 ## States
+Like scenarios almost all States are assumed to be provided without a prefix of "states/"  This includes both loading and saving functions in the core library and with in our scenario format. Again our roadmap will use this assumption only as a fallback behavior.
+
+For now use the convention of keeping all states in the `${BIOGEARS_ROOT}/states` folder and referring to them in scenario files as simply the path relative to states.
