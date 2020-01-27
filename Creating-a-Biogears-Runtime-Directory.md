@@ -139,7 +139,33 @@ However the runtime directory created contains more then the files which are req
           ├── System.xsd
           └── TestReport.xsd
 ```
+## Obtaining the files
+All source copies of BioGears > 7.0 contain a copy of the required files in `${ROOT}/share/data`  When the INSTALL target is run by the build system a pruned list of files contained in share/data will be placed in `${INSTALL_ROOT}/share/biogears/data` and  `${INSTALL_ROOT}/share/biogears/xsd`  These files are attached to the installed version of BioGears and are incompatible with previous and future BioGears releases. Starting in BioGears 7.4.0 we will install the libraries in to a versioned folder in share to help track compatibility. 
+
+So, before testing BioGears simply preform the following commands as is appropriate for your particular system configuration
+
+```
+   cd ~
+   mkdir -p biogears/runtme
+   cd biogears/runtime
+   cp /usr/local/share/biogears/data/* ./
+   cp /usr/local/share/biogears/xsd ./
+   #Example Biogears cmd_bio execution
+   /usr/local/bin/cmd_bio SCENARIO Combined/Cynthia.xml
+
+```
+
+
+
+BioGears development roadmap includes future enhancements to help the BioGears libraries find these installed files, but all releases up to BioGears 7.3.0 do require that the library be run from a runtime dir.  Starting with BioGears 7.3.0 a API user can pass a WORKING_DIR to the physiology_engine, but currently no provided example utilities implement this feature. Moving forward it is our hope to support BIOGEARS_DATA_ROOT and BIOGEARS_XSD_ROOT env variables for configuring fall back locations of the RUNTIME_DIR. Additionally future versions of BioGears starting with 7.4.0 will support --dataroot and --xsdroot flags for supporting end user configuration. 
+
 
 ## Scenarios
+Scenario files are optional for running BioGears, but are also our most common execution scenario. A user is free to install the provided Scenarios in `${INSTALL_ROOT}/share/biogears/data/Scenarios` or author there own.  For legacy reasons BioGears utilities almost always assume Scenarios are provided with out an assumed Scenario folder which is appened by the library. 
 
+```
+#Example of running Cynthia.xml
+/usr/local/bin/scenario_driver Combined/Cynthia.xml #This will launch Scenarios/Combined/Cynthia.xml
+/usr/local/bin/scenario_driver Scenarios/Combined/Cynthia.xml #Error could not open Scenarios/Scenarios/Combined/Cynthia.xml
+```
 ## States
