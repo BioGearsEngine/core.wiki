@@ -1,4 +1,5 @@
 # Core Library
+BioGears core library represents libbiogears libbiogears_cdm and libbiogears_circuit_test
 
 ## Physiology Improvements
 
