@@ -1,6 +1,6 @@
-== Core Library Physiology Improvements == 
+##Core Library Physiology Improvements
 
-== Core Library Back-end Improvements ==
+##Core Library Back-end Improvements
 * Compile Time Dimensional Analysis
 * Non Export Serialization API
   * XSD -> Protobuf 
