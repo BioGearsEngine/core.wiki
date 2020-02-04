@@ -1,5 +1,7 @@
 * Compile Time Dimensional Analysis
 * Non Export Serialization API
+  * XSD -> Protobuf 
+  * JSON Serialization Support
 * Language Hooks
    * Python 3.X
    * C#
@@ -11,3 +13,8 @@
 * Improved Scenario Executor
 * Unreal Engine Plugin
 * Unity Plugin 
+* Improved Runtime_Directory Control
+  * BIOGEARS_DATA_ROOT
+  * BIOGEARS_XSD_ROOT
+* No Exceptions thrown across DLL boundries
+* No Memory allocation across DLL boundries
