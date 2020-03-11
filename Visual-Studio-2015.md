@@ -1,5 +1,9 @@
-# **_The following instructions are archived for releases of BioGears < 7.3.X. As of Release 7.4.X BioGears will stil build using these instructions, but future C++17 and C++20 features will require building against later versions of visual studio_**
+### NOTICE
+* BioGears CI no longer builds Visual Studio 2015 Variants. 
+* This article is archived for releases of BioGears < 7.3.X. 
+* As of Release 7.4.X BioGears will still build using these instructions, but future C++17 and C++20 features will require building against later versions of visual studio
 
+### Instructions
 Building on Windows requires installation of the following packages
 
 | Package | URL  |
