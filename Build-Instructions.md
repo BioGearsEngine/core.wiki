@@ -7,6 +7,7 @@ BioGears requires the following libraries to compile.  The specific versions lis
 
 | Project | Version  | Release Date  | URL  |
 |---|---|---|---|
+|cmake| 3.16 | March 4, 2020 | [win](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-win64-x64.msi) [linux](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz) [macos](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Darwin-x86_64.dmg)
 |  eigen | 3.3.4  |  2017-12-29 | [zip](http://bitbucket.org/eigen/eigen/get/3.3.4.zip) [tar.gz](http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz)  |
 |  log4cpp | 1.1.4  |  2018-07-12 | [zip](https://github.com/StevenAWhite/log4cpp/archive/master.zip)  |
 |  xerces-c |   3.2.1 | 2010-04-21 | [zip](http://apache.mirrors.pair.com//xerces/c/3/sources/xerces-c-3.2.2.zip) [tar.gz](http://apache.mirrors.pair.com//xerces/c/3/sources/xerces-c-3.2.2.tar.gz)  |
