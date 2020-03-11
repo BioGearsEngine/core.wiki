@@ -3,7 +3,7 @@ Building on Windows requires installation of the following packages
 | Package | URL  |
 |---|---|
 |Visual Studio 2017| [Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) 
-|CMake 3.12| https://cmake.org/files/v3.12/cmake-3.12.0-rc3-win64-x64.msi|
+|CMake 3.16| https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-win64-x64.msi|
 
 *Installing Visual Studio*
 
@@ -11,7 +11,7 @@ When installing visual studio select expert installation and install cpp and cli
 
 *Installing CMake*
 
-Once Visual Studio is installed simply run the MSI installer for CMake 3.11 or higher and select the INSTALL CMAKE in System Path to ensure it can be run from the command line.
+Once Visual Studio is installed simply run the MSI installer for CMake 3.16 or higher and select the INSTALL CMAKE in System Path to ensure it can be run from the command line.
 
 **Building Dependecies**
 
