@@ -2,12 +2,12 @@ Building on Windows requires installation of the following packages
 
 | Package | URL  |
 |---|---|
-|Visual Studio 2017| [Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) 
+|Visual Studio 2019| [Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) 
 |CMake 3.16| https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-win64-x64.msi|
 
 *Installing Visual Studio*
 
-When installing visual studio select expert installation and install cpp and cli support. Instructions from micrsofot can be found [here](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation)
+When installing visual studio select expert installation and install cpp and cli support. Instructions from Microsoft can be found [here](https://docs.microsoft.com/en-us/cpp/build/vscpp-step-0-installation)
 
 *Installing CMake*
 
@@ -19,7 +19,7 @@ It is suggested to gather all your deps in a UNIX style sysroot creating a bioge
 
 *Building eigen*
 
-Eigen uses CMake as a build system and is a header only library so installation is very straight foward. If you haven't built Eigen before bewarned it comes with a large test suite which can take some time in configuration.  I suggest setting BUILD_TESTING=OFF before running CMake for the first time, however this can sometimes cause issues in the configuraiton step. If it does simple enable testing on the first run and disable on a second pass.  
+Eigen uses CMake as a build system and is a header only library so installation is very straight forward. If you haven't built Eigen before be warned it comes with a large test suite which can take some time in configuration.  I suggest setting BUILD_TESTING=OFF before running CMake for the first time, however this can sometimes cause issues in the configuration step. If it does simple enable testing on the first run and disable on a second pass.  
 
 | Variable | Value  | Note
 |---|---|---|
@@ -32,8 +32,8 @@ Open a  *x64 Native Tools Command Prompt* browse to your eigen source code to en
   cd <Eigen Source Code>
   mkdir build
   cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/external
-  cmake .. -G "Visual Studio 15 2017 Win64" -DBUILD_TESTING=OFF -DEIGEN_TEST_NOQT=ON 
+  cmake .. -G "Visual Studio 16 2019" -A x64 -DCMAKE_INSTALL_PREFIX=C:/biogears/external
+  cmake .. -G "Visual Studio 16 2019" -A x64 -DBUILD_TESTING=OFF -DEIGEN_TEST_NOQT=ON 
   cmake --build . --config Release 
   cmake --build . --config Release --target install
 ```  
@@ -50,7 +50,7 @@ Log4CPP is also a cmake project. So it is simple to build and configure.
   cd <Source Code>
   mkdir build
   cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_DEBUG_POSTFIX=_d -DCMAKE_INSTALL_PREFIX=C:/biogears/external
+  cmake .. -G "Visual Studio 16 2019" -A x64 -DCMAKE_DEBUG_POSTFIX=_d -DCMAKE_INSTALL_PREFIX=C:/biogears/external
   cmake --build . --config Release 
   cmake --build . --config Release --target install
   cmake --build . --config Debug 
@@ -69,7 +69,7 @@ Also a CMake project fairly easy to build.
   cd <Source Code>
   mkdir build
   cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_DEBUG_POSTFIX=_d -DCMAKE_INSTALL_PREFIX=C:/biogears/external
+  cmake .. -G "Visual Studio 16 2019" -A x64 -DCMAKE_DEBUG_POSTFIX=_d -DCMAKE_INSTALL_PREFIX=C:/biogears/external
   cmake --build . --config Release 
   cmake --build . --config Release --target install
   cmake --build . --config Debug 
@@ -87,7 +87,7 @@ CMake one more time.
   cd <Source Code>
   mkdir build
   cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/external
+  cmake .. -G "Visual Studio 16 2019" -A x64 -DCMAKE_INSTALL_PREFIX=C:/biogears/external
   cmake --build . --config Release 
   cmake --build . --config Release --target install
 ```  
@@ -110,6 +110,6 @@ git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  -DBiogears_BUILD_JAVATOOLS=OFF -DBiogears_BUILD_HOWTOS=OFF ..
+cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  -DBiogears_BUILD_JAVATOOLS=OFF -DBiogears_BUILD_HOWTOS=OFF ..
 cmake --build . --config Release --target scenario_driver
 ```
