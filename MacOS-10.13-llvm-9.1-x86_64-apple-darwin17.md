@@ -37,7 +37,7 @@ Then append your .bash_profile to include ~/xsd-4.0.0-i686-macos/bin
 ### Installing CMake
 We will assume that you install cmake through the image provided: 
 
-* Cmake 3.12 -- [package](https://cmake.org/files/v3.12/cmake-3.12.0-Darwin-x86_64.dmg) 
+* Cmake 3.16 -- [package](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Darwin-x86_64.dmg) 
 
 This will also install the GUI (will help with compilation and debuging)
 
