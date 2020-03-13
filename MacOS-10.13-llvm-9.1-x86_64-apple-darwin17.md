@@ -52,7 +52,7 @@ For this installation I will assume that you are working in ~/Desktop/biogears d
 
 First confirm your username by using typing `whoami`
 
-In the following examples replace <USER> with the output of `whoami`
+In the following examples replace `<USER>` with the output of `whoami`
 ```
 cd ~/Desktop/biogears
 git clone https://github.com/BioGearsEngine/core.git core
