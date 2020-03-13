@@ -50,13 +50,16 @@ You can also install through brew:
 ## Building BioGears
 For this installation I will assume that you are working in ~/Desktop/biogears directory
 
+First confirm your username by using typing `whoami`
+
+In the following examples replace <USER> with the output of `whoami`
 ```
 cd ~/Desktop/biogears
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build; cd build
 cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
-                 -DCMAKE_PREFIX_PREFIX_PATH='/usr/local/opt;/User/abaird/biogearsExternal/xsd-4.0.0-i686-macosx'
+                 -DCMAKE_PREFIX_PREFIX_PATH='/usr/local/opt;/home/<USER>/biogearsExternal/xsd-4.0.0-i686-macosx'
                  -DBiogears_BUILD_JAVATOOLS=OFF \ 
                  -DBiogears_BUILD_HOWTOS=OFF \
                  ..
