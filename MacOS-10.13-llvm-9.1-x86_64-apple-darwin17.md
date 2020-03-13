@@ -20,8 +20,8 @@ Now make sure you link the /usr/local/opt folder in your .bash_profile (Note thi
   brew  install log4cpp
   brew  install xerces-c
 ```
-Code synthesis xsd: 
-download prebuild libraries and unzip:
+### Installing Code synthesis xsd: 
+download prebuild libraries (you might need to accept a self signed certificate here. If that is the case just run the same command with the --no-check-certificate flag at the end of the wget command) and unzip:
 
 ```
 cd ~/
