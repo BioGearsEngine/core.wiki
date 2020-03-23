@@ -34,7 +34,7 @@ If you do not want to install CMake 3.12 as a global package remember to update 
 cd ~
 mkdir src
 cd src
-wget https://cmake.org/files/v3.12/cmake-3.12.0-rc3.tar.gz
+wget https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz
 tar -xf cmake-3.12.0*.tar.gz
 cd cmake-3.12.0-rc3
 ./bootstrap --parallel=4 --prefix=/usr/local
