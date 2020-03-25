@@ -37,7 +37,7 @@ Existing HowTos
 * VasopressinShockTherapy
 
 ## Running HowTos
-
+### Note: this is for running a how-to in a linux environment
 ```
    export BIOGEARS_ROOT=/opt/biogears
     cd BIOGERARS_ROOT}/build-gcc5.4
