@@ -46,6 +46,8 @@ Existing HowTos
 ```
 
 ## Creating New HowTos
+### Note: this is for creating a how-to in a linux environment
+
 One of the easiest ways to prototype with the BioGears API is by cloning a HowTo and creating your own example inside the BioGears code base yourself. This is easily done by simply copying the directroy of bolusdrug to myexample
 
 ```
