@@ -35,8 +35,8 @@ cd ~
 mkdir src
 cd src
 wget https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz
-tar -xf cmake-3.12.0*.tar.gz
-cd cmake-3.12.0-rc3
+tar -xf cmake-3.16.0*.tar.gz
+cd cmake-3.16.0-rc3
 ./bootstrap --parallel=4 --prefix=/usr/local
 make -j4
 sudo make install
