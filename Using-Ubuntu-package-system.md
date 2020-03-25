@@ -27,16 +27,16 @@ These instructions depend on the following packages
 
 *Installing CMake*
 
-* Cmake 3.16 -- [source](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz) 
+* Cmake 3.16 -- [source](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5.tar.gz) 
 
 If you do not want to install CMake 3.16 as a global package remember to update your PATH variable to include the installation directory you choose.
 ```
 cd ~
 mkdir src
 cd src
-wget https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz
-tar -xf cmake-3.16.0*.tar.gz
-cd cmake-3.16.0-rc3
+wget https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5.tar.gz
+tar -xf cmake-3.16.*.tar.gz
+cd cmake-3.16.5
 ./bootstrap --parallel=4 --prefix=/usr/local
 make -j4
 sudo make install
