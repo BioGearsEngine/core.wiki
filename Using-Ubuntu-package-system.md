@@ -60,6 +60,12 @@ wget https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd_4.0.0-1
 sudo dpkg -i xsd_4.0.0-1_amd64.deb
 ```
 
+*installing SSL*
+```
+sudo apt-get install libssl-dev
+```
+Note that this step can be avoided if you instead uncheck the CMake setting *MZ_OPENSSL*.
+
 __Building Biogears Core__
 
 ```
