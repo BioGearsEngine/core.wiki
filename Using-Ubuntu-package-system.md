@@ -64,7 +64,7 @@ sudo dpkg -i xsd_4.0.0-1_amd64.deb
 ```
 sudo apt-get install libssl-dev
 ```
-Note that this step can be avoided if you instead uncheck the CMake setting *MZ_OPENSSL*.
+*Note that this step can be avoided if you instead uncheck the CMake setting MZ_OPENSSL*.
 
 __Building Biogears Core__
 
