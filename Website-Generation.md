@@ -14,11 +14,9 @@
 
 1. Checkout the current master branch of biogears
 
-2. In the Solution Explorer in Visual Studio, search for gen-website-docs
+2. In the Solution Explorer in Visual Studio, search for either 'docs-stage', 'docs-prepare', or 'docs-doxygen'
 
-* Open core/projects/java/biogears/CmakeLists.txt and uncomment any lines corresponding to gen-website-docs. If you find it, move on to step 3. If it's not present:
-
-* Additionally, Open CMake and ensure that the options to build Biogears_BUILD_JAVATOOLS and Biogears_BUILD_DOCUMENTATION are enabled, then configure and generate
+* If they are not present, open CMake and ensure that the options to build Biogears_BUILD_JAVATOOLS and Biogears_BUILD_DOCUMENTATION are enabled, then configure and generate. After doing this visual studios should notify you that the solution has changed.
 
 3. Run cmd_bio several times with the arguments 'GENSTATES', 'VALIDATE all' (this one will likely take a few hours), 'GENTABLES'. You should know these have run correctly if the folder 'validation' inside of the 'runtime' folder has a number of newly generated tables inside of it.
 
