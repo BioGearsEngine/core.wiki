@@ -19,20 +19,8 @@ Now make sure you link the /usr/local/opt folder in your .bash_profile (Note thi
   brew  install eigen
   brew  install log4cpp
   brew  install xerces-c
+  brew  install xsd
 ```
-### Installing Code synthesis xsd: 
-download prebuild libraries (you might need to accept a self signed certificate here. If that is the case just run the same command with the --no-check-certificate flag at the end of the wget command) and unzip:
-
-```
-cd ~/
-mkdir biogearsExternal
-cd biogearsExternal
-wget https://www.codesynthesis.com/download/xsd/4.0/macosx/i686/xsd-4.0.0-i686-macosx.tar.bz2
-tar -jxvf archive_name.tar.bz2
-```
-
-Then append your .bash_profile to include ~/xsd-4.0.0-i686-macos/bin
-
 
 ### Installing CMake
 We will assume that you install cmake through the image provided: 
@@ -50,16 +38,13 @@ You can also install through brew:
 ## Building BioGears
 For this installation I will assume that you are working in ~/Desktop/biogears directory
 
-First confirm your username by using typing `whoami`
-
-In the following examples replace `<USER>` with the output of `whoami`
 ```
 cd ~/Desktop/biogears
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build; cd build
 cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
-                 -DCMAKE_PREFIX_PREFIX_PATH='/usr/local/opt;/home/<USER>/biogearsExternal/xsd-4.0.0-i686-macosx'
+                 -DCMAKE_PREFIX_PATH='/usr/local/opt'
                  -DBiogears_BUILD_JAVATOOLS=OFF \ 
                  -DBiogears_BUILD_HOWTOS=OFF \
                  ..
