@@ -150,8 +150,8 @@ So, before testing BioGears simply preform the following commands as is appropri
    cd biogears/runtime
    cp /usr/local/share/biogears/data/* ./
    cp /usr/local/share/biogears/xsd ./
-   #Example Biogears cmd_bio execution
-   /usr/local/bin/cmd_bio SCENARIO Combined/Cynthia.xml
+   #Example Biogears bg-cli execution
+   /usr/local/bin/bg-cli SCENARIO Combined/Cynthia.xml
 
 ```
 
