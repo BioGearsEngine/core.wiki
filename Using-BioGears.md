@@ -26,8 +26,8 @@ The first results of BioGears are the libBioGears shared libraries. Most users w
 | Target | Purpose | Notes |
 |--------|---------|---------|
 | [howto_*](HowTos) | API Examples | **Biogears_BUILD_HOWTOS** <br> Targets automatically created based on folder structure. Each test has an additional control value BUILD_EX_howto-${NAME} example BUILD_EX_howto-Smoke. Which can be used to toggle off sets of unneeded examples and speed up build times.  |
-| [cmd_bio](CmdBio) | Command Line executable for interacting with libBiogears | **Biogears_BUILD_CMD_TOOLS** <br>  Supports multiple ways to run XML scenarios including bulk parallel simulations.  Additionally supports the generation of data files absed on csv components | 
-| [scenario_driver](ScenarioDriver) | Simple EXE to run a single Scenario XML file using libBioGears | **Biogears_BUILD_SCENARIO_DRIVER** |
+| [bg_cli](bg-cli) | Command Line executable for interacting with libBiogears | **Biogears_BUILD_TOOLS** <br>  Supports multiple ways to run XML scenarios including bulk parallel simulations.  Additionally supports the generation of data files absed on csv components | 
+| [bg_cli](bg-scenario) | Simple EXE to run a single Scenario XML file using libBioGears | **Biogears_BUILD_TOOLS** |
 
 
 ## Working with BioGears
@@ -50,19 +50,19 @@ core/
 |  |-biogears-common
 |  |-biogears
 |  |-... <other Projects>
-|  `- cmd_bio
+|  `- cli
 `--share    <Runtime files and python scripts>
    | -- data  <Runtime files specific to the BioGears release>
    | --- ...
    ` --- xsd  <XML Schemal definition files for the cdm format
 ```
 
-Each build target is stored in a subfolder of the projects folder. THe CMakeLists.txt file in _projects_ has one `include_subdirectory(dir)` line for each dir in _projects_  Each subdirectory has its own CMakeLists.txt file which are written using basic meta programing techniques avaliable in CMake and are mostly identical.  To create your own new subproject simply use __cmd_bio__ as a template and copy it to a new directyory of your choice then make a few edits to projects/CMakeLists.txt and projects/<New Dir>/CMakeLists.txt and rerun cmake.
+Each build target is stored in a subfolder of the projects folder. THe CMakeLists.txt file in _projects_ has one `include_subdirectory(dir)` line for each dir in _projects_  Each subdirectory has its own CMakeLists.txt file which are written using basic meta programing techniques avaliable in CMake and are mostly identical.  To create your own new subproject simply use __bg-cli__ as a template and copy it to a new directyory of your choice then make a few edits to projects/CMakeLists.txt and projects/<New Dir>/CMakeLists.txt and rerun cmake.
 
 #### Example
  Lets assume you want to create a new subproject called showcase. With the goal of running a few scenario files that showcase features in the BioGears SDK.
  
- 1. Copy cmd_bio/ to showcase/
+ 1. Copy bg-cli/ to showcase/
  2. Edit projects/CMakeLists.txt and insert `include_subdirectory(showcase)` around line 160
 ```
 154 add_subdirectory(biogears-common)
@@ -71,18 +71,18 @@ Each build target is stored in a subfolder of the projects folder. THe CMakeList
 157 add_subdirectory(test_driver)
 158 add_subdirectory(howto)
 159 add_subdirectory(unit)
-160 add_subdirectory(cmd_bio)
+160 add_subdirectory(bg-cli)
 161 add_subdirectory(showcase)  #Added New Showcase project to CMakleLists
 162 add_subdirectory(circuit_profiler)
  ```
  3. Edit projects/showcase/CMakeLists.txt
-    1. Find and Replace CMD_TOOLS with SHOWCASE 
-    2. Edit line 14 cmd_bio -> showcase
+    1. Find and Replace BUILD_TOOLS with SHOWCASE 
+    2. Edit line 14 bg-cli -> showcase
     3. Edit line 15 bio -> sc
 4. Modify the source files in projects/showcase/src/ as you see fit
 5. Rerun CMake and the project should start building
 
-That is the complete process for adding a new subproject to BioGears. cmd_bio links against all BioGears libraries so you should be able to use any funciton in the BioGears SDK if you include the appropriate headers. Using these instructions the project will automatically added to the INSTALL and STAGE targets once they are built.  You can add additional dependeincies for your subproject by adding find_package statments to the Requirments section of CMakeLists.txt in your subproject folder.
+That is the complete process for adding a new subproject to BioGears. bg-cli links against all BioGears libraries so you should be able to use any funciton in the BioGears SDK if you include the appropriate headers. Using these instructions the project will automatically added to the INSTALL and STAGE targets once they are built.  You can add additional dependeincies for your subproject by adding find_package statments to the Requirments section of CMakeLists.txt in your subproject folder.
 
 ### Building against BioGears with CMake
 Now most integrators will want to make their own project as indepdent from BioGears as possible. Using this method it is easy to maintain a clone of BioGears and update it as major release come out indepdent of your own projects code revision system. For this project you would clone and build biogears using the  [instructions](Build-Instructions) avaliable on [this wiki](https://github.com/BioGearsEngine/core/wiki/).  Next update your CMakeCache and set the __CMAKE_INSTALL_PREFIX__ variable
