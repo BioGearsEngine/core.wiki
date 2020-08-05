@@ -5,7 +5,7 @@ Once you have a working solution of BioGears on Visual Studios, the first step i
 
 After building the general BioGears code, it is important to also build specific components of the solution. Each component can be built by finding the proper file in the solution tab on Visual Studio, right clicking on it, and selecting the "build" option. The file that need to be built are as follows:
 
-    scenario_driver in the "Binaries" folder
+    bg-cli or bg-scenario in the "Binaries" folder
     STAGE in the "CMakePredefinedTargets" folder
     gen-states in the "Java" folder
 
