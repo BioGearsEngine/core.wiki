@@ -57,7 +57,7 @@ Each entry in this list is written as though you are starting from your home dir
 *Building eigen*
 
 ```
-wget http://bitbucket.org/eigen/eigen/get/3.3.4.tar.gz
+wget https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.tar.gz
 tar -xf 3.3.4.tar.gz
 cd eigen-eigen-5a0156e40feb
 mkdir build-arm ; cd build-arm
