@@ -84,7 +84,7 @@ ninja install
 *Building xerces-c*
 
 ```
-wget http://mirror.olnevhost.net/pub/apache//xerces/c/3/sources/xerces-c-3.2.1.tar.gz
+wget https://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.1.tar.bz2
 tar -xf xerces-c-3.2.1.tar.gz
 cd xerces-c-3.2.1
 mkdir build-arm ; cd build-arm
