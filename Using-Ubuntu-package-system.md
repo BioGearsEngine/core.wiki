@@ -78,5 +78,5 @@ cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                  -DBiogears_BUILD_HOWTOS=OFF \
                  ..
 
-ninja scenario_driver
+ninja bg-scenario
 ```
