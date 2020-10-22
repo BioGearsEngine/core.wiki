@@ -132,7 +132,7 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnuea
                -DBiogears_BUILD_JAVATOOLS=OFF \
                -DBiogears_BUILD_HOWTOS=OFF \
                ..
-cmake --build . --config Release --target scenario_driver
+cmake --build . --config Release --target bg-scenario
 ```
 *If you are targeting a different ARM processor besides armv7-a with the armeabi then remember to pass to avoid the previously mentioned linker errors 
 ```
