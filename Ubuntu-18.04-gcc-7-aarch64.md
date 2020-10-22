@@ -118,5 +118,5 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-g
                -DBiogears_BUILD_JAVATOOLS=OFF \
                -DBiogears_BUILD_HOWTOS=OFF \
                ..
-cmake --build . --config Release --target scenario_driver
+cmake --build . --config Release --target bg-scenario
 ```
