@@ -110,6 +110,6 @@ git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build
 cd build
-cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  -DBiogears_BUILD_JAVATOOLS=OFF -DBiogears_BUILD_HOWTOS=OFF ..
-cmake --build . --config Release --target bg-scenario
+cmake -G "Visual Studio 16 2019" -A x64 -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  -DBiogears_BUILD_HOWTOS=OFF ..
+cmake --build . --config Release --target bg-cli
 ```
