@@ -59,7 +59,6 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 * ### [[Compiling on Ubuntu 18.04 gcc-7 x86_64]]
 * ### [[Compiling on Ubuntu 18.04 gcc-7 aarch64 ]]
 * ### [[Compiling on Ubuntu 18.04 gcc-7 armhf]]
-* ### [[Compiling on Ubuntu 18.04 gcc-7 clang]]
 
 ## MacOS 
 This section will cover building BioGears on MacOS using Xcode and brew package manager
