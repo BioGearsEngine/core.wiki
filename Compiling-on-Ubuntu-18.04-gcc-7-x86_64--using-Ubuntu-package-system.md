@@ -75,8 +75,7 @@ cd core
 mkdir build; cd build
 cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                  -DBiogears_BUILD_JAVATOOLS=OFF \
-                 -DBiogears_BUILD_HOWTOS=OFF \
                  ..
 
-ninja bg-scenario
+ninja bg-cli
 ```
