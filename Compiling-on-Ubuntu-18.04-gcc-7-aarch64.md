@@ -117,5 +117,5 @@ cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-g
                -DCMAKE_FIND_ROOT_PATH =/opt/biogears/external_aarch64 \
                -DBiogears_BUILD_HOWTOS=OFF \
                ..
-cmake --build . --config Release --target bg-scenario
+cmake --build . --config Release --target bg-cli
 ```
