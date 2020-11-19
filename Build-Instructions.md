@@ -49,19 +49,19 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 </table>
 
 ## Windows
-* ### [[Visual Studio 2017 ]]
-* ### [[Visual Studio 2017 Win64]]
-* ### [[Visual Studio 2019 Win64]]
+* ### [[Compiling on Visual Studio 2017 ]]
+* ### [[Compiling on Visual Studio 2017 Win64]]
+* ### [[Compiling on Visual Studio 2019 Win64]]
 
 ## Linux
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
 
-* ### [[Ubuntu 18.04 gcc-7 x86_64]]
-* ### [[Ubuntu 18.04 gcc-7 aarch64 ]]
-* ### [[Ubuntu 18.04 gcc-7 armhf]]
-* ### [[Ubuntu 18.04 gcc-7 clang]]
+* ### [[Compiling on Ubuntu 18.04 gcc-7 x86_64]]
+* ### [[Compiling on Ubuntu 18.04 gcc-7 aarch64 ]]
+* ### [[Compiling on Ubuntu 18.04 gcc-7 armhf]]
+* ### [[Compiling on Ubuntu 18.04 gcc-7 clang]]
 
 ## MacOS 
 This section will cover building BioGears on MacOS using Xcode and brew package manager
 
-* ### [[MacOS 10.13 llvm 9.1 x86_64-apple-darwin17]]
+* ### [[Compiling on MacOS 10.13 llvm 9.1 x86_64-apple-darwin17]]
