@@ -51,7 +51,7 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 ## Windows
 * ### [[Compiling on Visual Studio 2017 ]]
 * ### [[Compiling on Visual Studio 2017 Win64]]
-* ### [[Compiling on Visual Studio 2019 Win64]]
+* ### [[Compiling on  Visual Studio 2019 Win64]]
 
 ## Linux
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
