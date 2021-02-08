@@ -17,7 +17,7 @@ BioGears requires the following libraries to compile.  The specific versions lis
 ### Platforms
 Biogears is tested on the following platforms.
 
-    windows-vc15-md-x64
+    windows-vc16-md-x64
     linux-gcc-core2_64
     linux-gcc-aarch64
     macos-llvm-yosemite
