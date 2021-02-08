@@ -3,11 +3,11 @@
 The following is a guide for building BioGears for a few target platform.  It is used as a guide. of our new build-system.
 
 ### Dependencies 
-BioGears requires the following libraries to compile.  The specific versions listed are used in our internal CI chain and will work easily with CMakes package system, but older versions are compatible with manual CMake configuration.
+BioGears requires the following libraries to compile.  The specific versions listed are used in our internal CI chain and will work easily with CMakes package system, but older versions are compatible with manual CMake configuration. Newer releases will generally include bug fixes and be compatible with BioGears unless API changes have occurred. If an incompatible version of a dependency is known we will document the issue until a fix is resolved. 
 
 | Project | Version  | Release Date  | URL  |
 |---|---|---|---|
-|cmake| 3.16 | March 4, 2020 | [win](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-win64-x64.msi) [linux](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Linux-x86_64.tar.gz) [macos](https://github.com/Kitware/CMake/releases/download/v3.16.5/cmake-3.16.5-Darwin-x86_64.dmg)
+|cmake| 3.19 | January 28, 2020 | [win](https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-win64-x64.msi) [linux](https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-Linux-x86_64.tar.gz) [macos]https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-macos10.10-universal.dmg)
 |  eigen | 3.3.4  |  2017-12-29 | [zip](https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.zip) [tar.gz](https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.tar.gz)  |
 |  log4cpp | 1.1.4  |  2018-07-12 | [zip](https://github.com/StevenAWhite/log4cpp/archive/master.zip)  |
 |  xerces-c |   3.2.3 | 2010-04-21 | [Build Here](https://xerces.apache.org/xerces-c/build-3.html)  |
