@@ -39,11 +39,12 @@ Existing HowTos
 ## Running HowTos
 ### Note: this is for running a how-to in a linux environment
 ```
-   export BIOGEARS_ROOT=/opt/biogears
-    cd ${BIOGERARS_ROOT}/build-gcc5.4
-    cd runtime
-    ../outputs/bin/howto-bolusdrug
+    cd /opt/biogears/build-gcc9/runtime
+    ../outputs/<CONFIG>/bin/howto-bolusdrug
 ```
+
+This is only an example your build path will very based on your build configuration. <CONFIG> is simply the name of which CMAKE_BUILD_TYPE you used during configuration generally this is Debug,Release,ReleaseWithDebInfo, or ReleaseMinSize. In general, you simply need to change to the sub directory runtime inside your CMake build folder and execute the howto using a relative path. 
+
 
 ## Creating New HowTos
 ### Note: this is for creating a how-to in a linux environment
@@ -51,8 +52,7 @@ Existing HowTos
 One of the easiest ways to prototype with the BioGears API is by cloning a HowTo and creating your own example inside the BioGears code base yourself. This is easily done by simply copying the directroy of bolusdrug to myexample
 
 ```
-   export BIOGEARS_ROOT=/opt/biogears
-   cd ${BIOGERARS_ROOT}/projects/howto
+   cd /opt/biogears/projects/howto
    cp -r BolusDrug MyExample
    rename 's/BolusDrug/MyExample/' MyExample/src/*
 ```
@@ -60,8 +60,7 @@ One of the easiest ways to prototype with the BioGears API is by cloning a HowTo
 Now simply rerun cmake in your build dir and it will add the new MyExample howto as a final target
 
 ```
-   export BIOGEARS_ROOT=/opt/biogears
-   cd ${BIOGERARS_ROOT}/build-gcc5.4
+   cd /opt/biogears}/build-gcc9
    cmake .
    ninja
 ```
