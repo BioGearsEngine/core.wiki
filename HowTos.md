@@ -40,7 +40,7 @@ Existing HowTos
 ### Note: this is for running a how-to in a linux environment
 ```
    export BIOGEARS_ROOT=/opt/biogears
-    cd BIOGERARS_ROOT}/build-gcc5.4
+    cd ${BIOGERARS_ROOT}/build-gcc5.4
     cd runtime
     ../outputs/bin/howto-bolusdrug
 ```
