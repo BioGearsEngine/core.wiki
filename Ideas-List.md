@@ -16,5 +16,5 @@ BioGears currently utilizes a burn model based on (insert reference here). Imple
 ## Idea 5: Expand SWIG Bindings
 The contributor will work with the BioGears team to create examples and documentation of bindings. To expand accessibility, the BioGears the team would like to see Python available natively in Python and Rust.  Our existing SWIG based language bindings for C# need testing when targeting Python and Rust output languages. This will require strong knowledge of the target language to properly test the cross language dll loading.  Strong software engineering skills will be used to properly develop unit test of each language binding to prove that the resulting hooks work as intended. Some tweaks will be required to the existing templates to accommodate language limitations. The selected student will work side by side our existing team to identify the required changes and develop mitigations.
 
-##Additional ideas 
+## Additional Areas of Work
 While the above ideas are our current teams priorities all Enhancement issues on https://github.com/BioGearsEngine/core/issues can be reviewed for submission and would be considered given a strong enough submission. 
