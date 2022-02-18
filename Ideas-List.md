@@ -1,4 +1,4 @@
-# 2021 Google Summer of Code Project Ideas
+# 2022 Google Summer of Code Project Ideas
 
 ## Idea 1: New CBRN Substance/Class of Agents
 Substances, including drugs, gases, and hormones, are transported through the body within the bloodstream and airflow in the Cardiovascular and Respiratory Systems, respectively. This provides important nutrients and waste removal for normal physiologic function. While previous efforts focused on pharmaceuticals and recovery agents to physiological insults, new BioGears efforts seek to model the negative physiology responses to chemical agents. The first implemented Chemical, Biological, Radioactive, Nuclear (CBRN) agent implemented was a nerve agent, Sarin. We want a contributor to come in and use the existing relevant foundation to expand the CBRN agent classes supported by BioGears to include either Cyanides or Pulmonary Agents. This project would include components of research, mathematical modeling, integration, and testing. 
