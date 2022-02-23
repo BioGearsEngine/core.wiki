@@ -8,7 +8,6 @@ These instructions depend on the following packages
 1. ninja-build
 1. libncurses5-dev
 1. libeigen3-dev
-1. liblog4cpp5-dev
 1. libxerces-c-dev
 
 
@@ -21,7 +20,6 @@ These instructions depend on the following packages
   sudo apt-get install g++
   sudo apt-get install automake
   sudo apt-get install libeigen3-dev
-  sudo apt-get install liblog4cpp5-dev
   sudo apt-get install libxerces-c-dev
 ```
 
@@ -46,9 +44,6 @@ sudo make install
 
   ```sudo apt-get install libeigen3-dev```
 
-*installing log4cpp*
-
-  ```sudo apt-get install liblog4cpp5-dev```
 
 *installing xerces-c*
 
