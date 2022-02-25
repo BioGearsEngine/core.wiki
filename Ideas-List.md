@@ -23,7 +23,7 @@ BioGears currently implements burn wounds in the engine as a function of bodily 
 
 Overall Rating: Medium
 
-## Idea 5: (Language Bindings) Expand SWIG Bindings - 175 
+## Idea 5: (Language Bindings) Expand SWIG Bindings - 175 Hours
 To expand accessibility, the BioGears the team would like to see Python available natively in Python and Rust. Our existing SWIG based language bindings for C# need testing when targeting Python and Rust output languages. A candidate may choose to work on one or both target languages, at which point they will work with the BioGears team to become familiar with our existing templates and modify them as required by the target language. This project will require strong software engineering and communication skills to develop a suite of unit tests to run against each binding.  Our team will work with the candidate to provide examples of how each binding is used in its native language and suggest directions for the swig template modifications. As each language has its own capabilities and limitations some target specific modifications will be needed to work around each language's personality. This opportunity is ideal for any engineering/developer focused candidate and requires little prior knowledge to the physiology domain of the BioGears project. The selected contributor will work side by side our existing team to identify the required changes and develop mitigations. This project would include components of research (20%), mathematical modeling (0%), integration/development (40%), and testing/refining (40%).
 
 The expected outcomes of this project would be. 
