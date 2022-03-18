@@ -44,4 +44,19 @@ Biogears provides a demonstration test of the bindings which has been primarily 
 #Results
 Upon using SWIG bindings you will notice an additional language hook library `libbiogears_csharp`  This library depends on all other libbiogears dynamic libraries in the outputs directory. In addition to this directory a new folder is created along side the usual `Release` and `Debug` output sub directories the `chsarp directory`.  This directory contains all language hooks which should be included in your C# Biogears application. The code contains all the appropriate dynamic library hot loading code to refer to the required dynamic libraries at runtime. Your project simply needs to include the language hooks as its own code and then provide all BioGears DLLs and libxerces-c in its runtime directory in order to work. 
 
+```
+outputs/
+├── Release
+│   ├── lib
+│   └── bin        #Release dynamic libraries to be included in your projects runtime directory. Additionally xerces-c will be needed as well
+├── Debug
+│   ├── lib
+│   └── bin
+├── RelWithDebInfo
+│   ├── lib
+│   └── bin
+└── csharp          #Language Binding Code to be used in your project. Copy all files
+
+```
+
 BioGears embedded its IO files by default in libbiogears_io to avoid the need of having physical reference files at runtime.  As a user of BioGears you can either embedded your own language files in this library at compile time or read them directly from disk at runtime all file loading in BioGears will fallback to embeeded files if one exist transparently.  Please refer to our biogears_io documentation for more details.
