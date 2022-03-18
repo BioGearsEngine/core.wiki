@@ -34,37 +34,46 @@ share/data/
 ├──  BioGearsConfiguration.xml
 ├──  OverrideConfig.xml
 ├──  PopulationTemplate.xml
-├──  config
-├──  docs
-├──  ecg
-├──  environments
-├──  nutrition
-├──  override
-├──  patients
-├──  states
-├──  substances
-├──  templates
-└──  validation
+├──  config/
+├──  docs/
+├──  ecg/
+├──  environments/
+├──  nutrition/
+├──  override/
+├──  patients/
+├──  states/
+├──  substances/
+├──  templates/
+└──  validation/
 ```
 
 
 ## Scenario Files
 ```
 share/Scenarios/
-├──  AnesthesiaMachine
-├──  Burncare
-├──  BurncareStates
-├──  Combined
-├──  Compartments
-├──  ConsumeMeal
-├──  Drug
-├──  EnergyEnvironment
+├──  AnesthesiaMachine/
+├──  Burncare/
+├──  BurncareStates/
+├──  Combined/
+├──  Compartments/
+├──  ConsumeMeal/
+├──  Drug/
+├──  EnergyEnvironment/
 ├──  EngineState.xml
 ├──  InitialPatientState.xml
 ├──  InitialPatientStateAll.xml
-├──  Miscellaneous
+├──  Miscellaneous/
 ├──  OverrideTest.xml
-├──  Patient
-├──  Showcase
-└──  Validation
+├──  Patient/
+├──  Showcase/
+└──  Validation/
+```
+
+#XSD Files
+```
+../share/xsd/
+├── BioGearsDataModel.xsd
+├── CommonDataModel.xsd
+├── biogears/
+└── cdm/
 ```
