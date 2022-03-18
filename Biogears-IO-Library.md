@@ -27,40 +27,44 @@ Each time you build BioGears it will HAS the known data files and if any changes
 
 # Biogears Data Files
 
+
+## Data Files
 ```
-../share/data/
-├── [Jun  1  2021]  BioGearsConfiguration.xml
-├── [Jun  1  2021]  OverrideConfig.xml
-├── [Jun 22  2021]  PopulationTemplate.xml
-├── [Aug  5  2021]  config
-├── [Jan 19 11:09]  docs
-├── [Jun  1  2021]  ecg
-├── [Jun  1  2021]  environments
-├── [Jun  1  2021]  nutrition
-├── [Jun  1  2021]  override
-├── [Dec  9 16:10]  patients
-├── [Jan 24 11:39]  states
-├── [Jan 19 11:09]  substances
-├── [Jun  1  2021]  templates
-└── [Jun  1  2021]  validation
+share/data/
+├──  BioGearsConfiguration.xml
+├──  OverrideConfig.xml
+├──  PopulationTemplate.xml
+├──  config
+├──  docs
+├──  ecg
+├──  environments
+├──  nutrition
+├──  override
+├──  patients
+├──  states
+├──  substances
+├──  templates
+└──  validation
 ```
 
+
+## Scenario Files
 ```
-../share/Scenarios/
-├── [Jun  1  2021]  AnesthesiaMachine
-├── [Jun 22  2021]  Burncare
-├── [Jun 22  2021]  BurncareStates
-├── [Jun  1  2021]  Combined
-├── [Jun  1  2021]  Compartments
-├── [Jun  1  2021]  ConsumeMeal
-├── [Jun 22  2021]  Drug
-├── [Aug 12  2021]  EnergyEnvironment
-├── [Jun  1  2021]  EngineState.xml
-├── [Jun  1  2021]  InitialPatientState.xml
-├── [Jun  1  2021]  InitialPatientStateAll.xml
-├── [Jun 22  2021]  Miscellaneous
-├── [Jun  1  2021]  OverrideTest.xml
-├── [Mar  8 12:54]  Patient
-├── [Feb  1 12:46]  Showcase
-└── [Jun  1  2021]  Validation
+share/Scenarios/
+├──  AnesthesiaMachine
+├──  Burncare
+├──  BurncareStates
+├──  Combined
+├──  Compartments
+├──  ConsumeMeal
+├──  Drug
+├──  EnergyEnvironment
+├──  EngineState.xml
+├──  InitialPatientState.xml
+├──  InitialPatientStateAll.xml
+├──  Miscellaneous
+├──  OverrideTest.xml
+├──  Patient
+├──  Showcase
+└──  Validation
 ```
