@@ -26,3 +26,7 @@ brew install swig
 #For Windows simply download the pre built binaries and extract SWIG.exe and Libs in a bin directly CMAKE Can find. 
 http://www.swig.org/download.html
 ```
+
+# Configuring CMAKE 
+These instructions assume you have already built BioGears and would like to enable SWIG bindings for the first time.  If you do not know how to build BioGears please refer to our build instruction pages for your OS.
+
