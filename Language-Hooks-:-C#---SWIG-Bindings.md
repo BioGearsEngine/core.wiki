@@ -39,3 +39,4 @@ cmake \
 cmake --build . --config Release --target libbiogears-csharp
 ```
 
+Biogears provides a demonstration test of the bindings which has been primarily tested using Visual Studio 2021. This target is unittest_charp and will test many of the major calls such as creation of engines, stabilization, loading of serialized states, and the application of most patient actions along with referring to DataTracks to poll data between time advancements. These bindings are in active development and considered EXPERIMENTAL.  Please file issues for any errant behaviors noticed while interacting with them and feel free to push change request for improvements. 
