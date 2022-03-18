@@ -102,7 +102,7 @@ Io Manager is the IO Abstraction library which searches for Biogears files based
 3.  ENV{BIOGEARS_SCHEMA_ROOT} + given
 4.  On WIN32 ENV{APPDATA}\biogears\
 5.  On WIN32 ENV{HOMEPATH}\,biogears\
-6   On *NIX  ~/.biogears/
+6.  On *NIX  ~/.biogears/
 7.  The Value of CMAKE_INSTALL_PREFIX at compile time 
 8.  For packages installed using MSI,DMG  the default installer directory (until we can make this dynamic)
 9.  libBiogearsIO by Given
