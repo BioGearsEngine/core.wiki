@@ -93,3 +93,18 @@ share/Scenarios/
 ├── biogears/
 └── cdm/
 ```
+
+# IO Manager
+Io Manager is the IO Abstraction library which searches for Biogears files based on the presense of libbiogears_io and the operating system present. The manager has multiple fallback routines the following list is intended to document possible locations BioGears will search for files
+
+1.  Relative/Absolute File Path Given
+2.  ENV{BIOGEARS_DATA_ROOT} + Given
+3.  ENV{BIOGEARS_SCHEMA_ROOT} + given
+4.  On WIN32 ENV{APPDATA}\biogears\
+4.  On WIN32 ENV{HOMEPATH}\,biogears\
+5   On *NIX  ~/.biogears/
+6.  The Value of CMAKE_INSTALL_PREFIX at compile time 
+7.  For packages installed using MSI,DMG  the default installer directory (until we can make this dynamic)
+8.  libBiogearsIO by Given
+
+When All other fallback routines failed. BioGears will search each embedded directory using a key/value map where the key is the path relative to the embedding folder and the file name for instance `ecg\standardECG.xml`  this search is case sensitive and care should be taken when testing it to ensure the correct casing is known.   Weather BioGears finds a file or returns the embedding a char array of the entire file is passed to the IO processing library.  Theoretically this could have an impact on exceptionally large scenario files, but is almost a non issue on any modern hardware.
