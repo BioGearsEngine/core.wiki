@@ -28,19 +28,22 @@ Each time you build BioGears it will HAS the known data files and if any changes
 # Biogears Data Files
 Data Files are source from files in `/share/data`, `/share/Scenarios` and `/share/XSD`.  At compile time these files are embedded in to individual files which can be access through the `biogears::io-mnager` class and are categorized based on the following table. 
 
-| Category | Path | Note |
-|----------|------|------|
-| Config | share/data/config ||
-| EGC | share/data/ecg||
-| Environments | share/data/environments||
-| Nutrition |share/data/neutrition ||
-| Override | share/data/override ||
-| Patients | share/data/patients ||
-| States |share/data/states ||
-| Substances | share/data/substances ||
-| Templates | share/data/templates||
-| Scenarios | share/Scenarios |
-| XSD | share/xsd||
+| Category | Path | Required | Default | Note |
+|----------|------|----------|---------|------|
+| Config | share/data/config | Yes | DynamicStabiliztion.xml | Combination of bg-cli and libBioGears configuration files.  DynamicStabilization.xml, TimedStabilization.xml are required at runtime. |
+| EGC | share/data/ecg| Yes | StandardECG.xml | Array Constants for Sinus wave forms. An ECG is required. |
+| Environments | share/data/environments| Yes | StandardEnvironment.xml | Custom Environments for the atmospheric conditions for the simulation. At least one environment must be present.   |
+| Nutrition |share/data/neutrition | No | -- | Optional Meal definition files for the Patient Neutrition Action. |
+| Override | share/data/override | No | -- | List over override parameters when patient override action is true.  |
+| Patients | share/data/patients | No | DefaultMake.xml | Patient definition files for initial simulation inputs prior to stabilization.  Most scenarios refer to a patient file or state by path relative to the runtime directory, but inline patients are allowed in XML and API.|
+| States |share/data/states | No | -- | Serialized patients from any time in a simulation after stabilization. BioGears releases include all known patients in stabilized form by default, but any state could be added and removed from this list.  Embedded implementations are encouraged to generate states used for there exercises and embedded them to allow skipping of stabilization. |
+| Substances | share/data/substances | Yes | Several | List of substances tracked in biogears, water, saline, morphine, blood, ...  Multiple substances are required for stabilization to complete, but any substances can be tracked and infused in Bio gears for testing. Folder also includes Compound Substance definition for mixtures which can consist of various concentrations of known substances.|
+| Templates | share/data/templates| No | -- | List of development files for generating default substances list. These files are use by bg-cli GENDATA |
+| Scenarios | share/Scenarios | No | -- | Pre scripted Biogears timelines that allow the registering of data sources and scenario actions. This is the primary way of using BioGears for cli users.  However, the C++ api allows for immediate mode operations|
+| XSD | share/xsd| YES | ALL | These files are the XML schema files that allow BioGears to validate XML input files and throw reasonable error messages. If you remove all other files from the IO library it is just easier if you leave these. |
+
+* Required Files are needed in some form at startup
+
 ## Data Files
 ```
 share/data/
