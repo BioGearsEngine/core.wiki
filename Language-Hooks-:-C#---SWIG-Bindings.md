@@ -28,5 +28,14 @@ http://www.swig.org/download.html
 ```
 
 # Configuring CMAKE 
-These instructions assume you have already built BioGears and would like to enable SWIG bindings for the first time.  If you do not know how to build BioGears please refer to our build instruction pages for your OS.
+These instructions assume you have already built BioGears and would like to enable SWIG bindings for the first time.  If you do not know how to build BioGears please refer to our build instruction pages for your OS. Assuming the same layout as those pages the following is an example of rerunning CMake with additional directives to toggle on the SWIG Bindings
+
+```
+cd /opt/biogears/core/build
+cmake \
+               -Biogears_BUILD_SWIG_BINDINGS=ON \
+               -Biogears_BUILD_SWIG_CSHARP_BINDINGS=ON \
+               ..
+cmake --build . --config Release --target libbiogears-csharp
+```
 
