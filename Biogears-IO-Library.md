@@ -26,8 +26,21 @@ Patient, State, and Scenario files are easily removed and modified. Substance, E
 Each time you build BioGears it will HAS the known data files and if any changes were made it will embedded the modified files for that build.
 
 # Biogears Data Files
+Data Files are source from files in `/share/data`, `/share/Scenarios` and `/share/XSD`.  At compile time these files are embedded in to individual files which can be access through the `biogears::io-mnager` class and are categorized based on the following table. 
 
-
+| Category | Path | Note |
+|----------|------|------|
+| Config | share/data/config ||
+| EGC | share/data/ecg||
+| Environments | share/data/environments||
+| Nutrition |share/data/neutrition ||
+| Override | share/data/override ||
+| Patients | share/data/patients ||
+| States |share/data/states ||
+| Substances | share/data/substances ||
+| Templates | share/data/templates||
+| Scenarios | share/Scenarios |
+| XSD | share/xsd||
 ## Data Files
 ```
 share/data/
