@@ -123,7 +123,8 @@ cd /opt/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build-arm; cd build-arm
-cmake -G "Ninja" -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-7 \
+cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release \
+               -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-7 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH=/opt/biogears/external_arm \
