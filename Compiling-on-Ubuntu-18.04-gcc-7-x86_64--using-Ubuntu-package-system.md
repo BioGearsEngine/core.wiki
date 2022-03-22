@@ -68,7 +68,8 @@ cd /opt/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build; cd build
-cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
+cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release \
+                 -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                  -DBiogears_BUILD_JAVATOOLS=OFF \
                  ..
 
