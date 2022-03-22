@@ -88,6 +88,6 @@ cd /opt/biogears/
 git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build; cd build
-cmake -G "Ninja" -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr -DCMAKE_PREFIX_PATH=/opt/biogears/external  -DBiogears_BUILD_JAVATOOLS=OFF -DBiogears_BUILD_HOWTOS=OFF ..
+cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr -DCMAKE_PREFIX_PATH=/opt/biogears/external -DBiogears_BUILD_HOWTOS=ON ..
 cmake --build . --config Release --target bg-cli
 ```
