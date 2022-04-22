@@ -46,18 +46,6 @@ cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/opt/biogears/external ..
 ninja install
 ```
 
-*Building log4cpp*
-
-```
-cd ~/src
-wget https://github.com/StevenAWhite/log4cpp/archive/master.zip
-unzip master.zip
-cd log4cpp-master
-mkdir build ; cd build
-cmake -G Ninja -DCMAKE_INSTALL_PREFIX=/opt/biogears/external -DCMAKE_BUILD_TYPE=Release ..
-ninja install
-```
-
 *Building xerces-c*
 
 ```
