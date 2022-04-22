@@ -9,14 +9,13 @@ BioGears requires the following libraries to compile.  The specific versions lis
 |---|---|---|---|
 |cmake| 3.19 | January 28, 2020 | [win](https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-win64-x64.msi) [linux](https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-Linux-x86_64.tar.gz) [macos](https://github.com/Kitware/CMake/releases/download/v3.19.4/cmake-3.19.4-macos10.10-universal.dmg)
 |  eigen | 3.3.4  |  2017-12-29 | [zip](https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.zip) [tar.gz](https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.tar.gz)  |
-|  log4cpp | 1.1.4  |  2018-07-12 | [zip](https://github.com/StevenAWhite/log4cpp/archive/master.zip)  |
 |  xerces-c |   3.2.3 | 2018-09-19 | [Build Instructions](https://xerces.apache.org/xerces-c/build-3.html)  |
 |  xsd | 4.0  |  2014-07-22 | [zip](https://www.codesynthesis.com/download/xsd/4.0/windows/i686/xsd-4.0.0-i686-windows.zip) [tar.gz](https://www.codesynthesis.com/download/xsd/4.0/linux-gnu/x86_64/xsd-4.0.0-x86_64-linux-gnu.tar.bz2)  |
 |dirent.h  | [toronkko/dirent](https://github.com/tronkko/dirent/) | | [zip](https://github.com/StevenAWhite/dirent/archive/master.zip)
 
 ### Platforms
 Biogears is tested on the following platforms.
-
+    windows-vc17-md-x64
     windows-vc16-md-x64
     linux-gcc-core2_64
     linux-gcc-aarch64
@@ -50,8 +49,8 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 
 ## Windows
 * ### [[Compiling on Visual Studio 2017 ]]
-* ### [[Compiling on Visual Studio 2017 Win64]]
-* ### [[Compiling on  Visual Studio 2019 Win64]]
+* ### [[Compiling on Visual Studio 2019 Win64]]
+* ### [[Compiling on Visual Studio 2022 Win64]]
 
 ## Linux
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
