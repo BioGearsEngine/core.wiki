@@ -48,7 +48,6 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 </table>
 
 ## Windows
-* ### [[Compiling on Visual Studio 2017 ]]
 * ### [[Compiling on Visual Studio 2019 Win64]]
 * ### [[Compiling on Visual Studio 2022 Win64]]
 
