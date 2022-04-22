@@ -52,21 +52,6 @@ cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gnu
 ninja install
 ```
 
-*Building log4cpp*
-
-```
-cd ~/src/
-wget https://github.com/StevenAWhite/log4cpp/archive/master.zip
-unzip master.zip
-cd log4cpp-master
-mkdir build-aarch64 ; cd build-aarch64
-cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gnu-gcc-7 \
-               -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_aarch64 \
-               -DCMAKE_BUILD_TYPE=Release \
-               ..
-ninja install
-```
-
 *Building xerces-c*
 
 ```
