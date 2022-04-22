@@ -102,7 +102,7 @@ cmake -G "Ninja"
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH =/opt/biogears/external_aarch64 \
-               -DBiogears_BUILD_HOWTOS=ON \
+               -DBiogears_BUILD_HOWTOS=OFF \
                ..
 cmake --build . --config Release --target bg-cli
 ```
