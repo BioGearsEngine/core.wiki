@@ -25,7 +25,7 @@ Biogears is tested on the following platforms.
 | Variable | Purpose  | Example |
 |---|---|---|
 |CMAKE_ROOT_FIND_PATH | Search Path for Cross Patform Purposes | /opt/aarch64-sysroot/ |
-|CMAKE_PREFIX_PATH | Search path for CMake packages | /opt/xerces-c;/opt/xsd;/opt/log4cpp;/opt/xsd |
+|CMAKE_PREFIX_PATH | Search path for CMake packages | /opt/xerces-c;/opt/xsd|
 |CMAKE_INSTALL_PREFIX| Destination of Biogears libraries | C:/Biogears |
 |Biogears_BUILD_JAVATOOLS| Toogle building Java Tools (Deprecated) | ON/OFF |
 |Biogears_BUILD_HOWTOS| Toggle the building of SDK Examples | ON/OFF |
