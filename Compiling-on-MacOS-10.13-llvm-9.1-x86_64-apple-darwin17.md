@@ -17,7 +17,6 @@ Now make sure you link the /usr/local/opt folder in your .bash_profile (Note thi
   brew  install g++
   brew  install gcc
   brew  install eigen
-  brew  install log4cpp
   brew  install xerces-c
   brew  install xsd
 ```
