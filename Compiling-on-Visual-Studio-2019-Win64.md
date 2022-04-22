@@ -37,25 +37,7 @@ Open a  *x64 Native Tools Command Prompt* browse to your eigen source code to en
   cmake --build . --config Release 
   cmake --build . --config Release --target install
 ```  
-*Building log4cpp*
 
-Log4CPP is also a cmake project. So it is simple to build and configure. 
-
-| Variable | Value  | Note
-|---|---|---|
-| CMAKE_DEBUG_POSTFIX | _d | String to append to debug variant of any log |
-|CMAKE_INSTALL_PREFIX|C:/biogears/external|  Destination of libs after installation|
-
-```
-  cd <Source Code>
-  mkdir build
-  cd build
-  cmake .. -G "Visual Studio 15 2017 Win64" -DCMAKE_DEBUG_POSTFIX=_d -DCMAKE_INSTALL_PREFIX=C:/biogears/external
-  cmake --build . --config Release 
-  cmake --build . --config Release --target install
-  cmake --build . --config Debug 
-  cmake --build . --config Debug --target install
-```  
 *Building xerces-c*
 
 Also a CMake project fairly easy to build.
