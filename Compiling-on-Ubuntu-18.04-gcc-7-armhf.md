@@ -67,20 +67,6 @@ cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabi
 ninja install
 ```
 
-*Building log4cpp*
-
-```
-wget https://github.com/StevenAWhite/log4cpp/archive/master.zip
-unzip master.zip
-cd log4cpp-master
-mkdir build-arm ; cd build-arm
-cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-7 \
-               -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_arm \
-               -DCMAKE_BUILD_TYPE=Release \
-               ..
-ninja install
-```
-
 *Building xerces-c*
 
 ```
