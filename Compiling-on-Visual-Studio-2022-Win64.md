@@ -93,8 +93,8 @@ cd core
 mkdir build
 cd build
 cmake -G "Visual Studio 17 2022" -A x64 \ 
-      -DCMAKE_INSTALL_PREFIX=D:/biogears/usr \
-      -DCMAKE_PREFIX_PATH=D:/biogears/external  \
+      -DCMAKE_INSTALL_PREFIX=C:/biogears/usr \
+      -DCMAKE_PREFIX_PATH=C:/biogears/external  \
       -DBiogears_BUILD_HOWTOS=ON ..
 cmake --build . --config Release --target  bg-cli
 ```
