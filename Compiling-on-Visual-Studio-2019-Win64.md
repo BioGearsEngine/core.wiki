@@ -92,7 +92,6 @@ git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build
 cd build
-cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external  \
--DBiogears_BUILD_HOWTOS=ON ..
+cmake -G "Visual Studio 15 2017 Win64" -DCMAKE_INSTALL_PREFIX=C:/biogears/usr -DCMAKE_PREFIX_PATH=C:/biogears/external -DBiogears_BUILD_HOWTOS=ON ..
 cmake --build . --config Release --target  bg-cli
 ```
