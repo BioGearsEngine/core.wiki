@@ -4,6 +4,8 @@ BioGears now supports C# Language hooks through the use of SWIG Bindings Generat
 
 CMAKE controls the building of SWING bindings through the use of 
 
+## Warning our bindings work with SWIG 4.0.2 and will fail to generate properly with a swing compiler of 3.X or earlier.
+
 | Name | Note|
 |------|-----|
 | Biogears_BUILD_SWIG_BINDINGS | Turns on detection of SWIG and language support |
