@@ -9,8 +9,8 @@ Instead this documentation focuses on the creation of Architecture appropriate b
 
 ## Requirements 
 
-* Android NDK - android-ndk-r17c - Last GCC Release / Last gnustl release
-* Android SDK - API Level 29 / 30 
+* Android NDK - android-ndk-r17c - Last GCC Release / Last gnustl release - June 2018
+* Android SDK - API Level 29 / 30 - 2019
 
 
 ## Meta Build Scripts
