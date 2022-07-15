@@ -89,9 +89,16 @@ For each project you will need to configure a CMake by specifying the android-to
 ```
 
 ## Verifying your Build
-Verifying your build is simpliest on 
+Verifying your build is simplest on linux where the `file` command can be used to verify the processor type of a .so file.  
 
-##Other warnings
+```shell
+ file /mnt/e/burncare/ThirdParty/Artifacts/Android/arm64-v8a/rel/lib/libxerces-c-3.2.so
+/mnt/e/burncare/ThirdParty/Artifacts/Android/arm64-v8a/rel/lib/libxerces-c-3.2.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, BuildID[sha1]=19f7fba7d8f5c6ba481ef3f3483103c716f4c8fe, with debug_info, not stripped
+```
+
+On Windows platforms you may need to install WSL/Cygwin or a windows port of File to verify the build.  However, generally the extension of .so is enough to know you properly cross compiled to a non windows architecture, while on linux and macos care must be taken to ensure the resulting file is cross compiled as the file name does not change. 
+
+## Other warnings
 The Android DLL loader can be problematic. There are multiple ways to manually load DLLs in memory in your executable. Refer to `System.loadLibrary(String library); `  for additional information, but remember that order of these loadLIbrary calls maters and can avoid errors. If your app crashes while loading DLLs you can refer to logcat for more information, but the usual resolution is to load the dlls in the same order as compiled. Typically
 
 1. icu
