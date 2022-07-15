@@ -17,7 +17,7 @@ Instead this documentation focuses on the creation of Architecture appropriate b
 
 [CMakeLists.txt](https://github.com/BioGearsEngine/core/files/9123020/CMakeLists.txt)
 
-For this documentation I will be referring to the BioGears MetaBuild CMakeLists.txt. The purpose of this file is to simplify gathering of all the required third party libraries needed to make a cross compilation.  The script is attached to this documentation
+For this documentation I will be referring to the BioGears MetaBuild CMakeLists.txt. The purpose of this file is to simplify gathering of all the required third party libraries needed to make a cross compilation.  The script is attached to this documentation.  This file was designed to assist Unreal Engine 4 in compiling BioGears as part of its own build process but can be used generically. It is an ongoing project and has mostly been tested for use with Windows cross compiling Android.
 
 ### Example Use
 
@@ -43,3 +43,18 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 	-D BG_META_CONFIGURATION="rel" \
 	-D NATIVE_CODE_GENERATOR="Visual Studio 17 2022 Win64"
 ```
+
+## Instructions
+
+No mater what system you are on you must first download the Android SDK and Android NDK.  Due to changes in the STL and switch from g++ to clang.  These instructions assume the use of the 17c NDK.  Newer variants of the NDK should be able to build BioGears but some patches may be needed to other parts of the tool-chain. It is best if you do not install these components to your system, but instead create some Android folder on your system so you can manage multiple NDKs and SDKs. Create the following system variables
+
+* NDK_ROOT : Location of the folder named android-ndk-17c
+* SDK_ROOT : Location of the android SDK
+
+Once this is done  you will need to install the target API level and build tools for the Android SDK. This process has changed several times over the SDKs life time but can be done from the command line. The following instructions can be helpful if this is your first time using the SDK.  Insttall API 30 and 29.  You can save time by not installing any *System Image*as they are only needed for emulation and are the largest components. 
+
+[SDK Command Line](https://developer.android.com/studio/command-line)
+[SDK Gui](https://guides.codepath.com/android/installing-android-sdk-tools)
+
+
+
