@@ -30,7 +30,8 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 	" -D CMAKE_TOOLCHAIN_FILE=" + android_toolchain_file \
 	" -D ANDROID_STL=gnustl_shared" \
 	" -D ANDROID_CPP_FEATURES='rtti;exceptions'" \
-	" -D ANDROID_ABI=" + ((config.architecture == "armeabi-v7a") ? "armeabi-v7a" : "arm64-v8a") + ((config.architecture == "arm64-v8a") ? "" : " -DANDROID_ARM_NEON=ON") \
+	" -D ANDROID_ABI="arm64-v8a" \
+        " -DANDROID_ARM_NEON=ON" \
 	" -D ANDROID_PLATFORM=\"android-24\"" \
 	" -D CMAKE_INSTALL_PREFIX=" + config.install_path \
 	" -D CMAKE_PREFIX_PATH=" + config.native_path \
@@ -40,5 +41,5 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 	" -D BG_META_PLATFORM=" + config.platform \
 	" -D BG_META_ARCHITECTURE=" + config.architecture \
 	" -D BG_META_CONFIGURATION=" + config.configuration \
-	" -D NATIVE_CODE_GENERATOR=\"Visual Studio 15 2017 Win64\""
+	" -D NATIVE_CODE_GENERATOR="Visual Studio 15 2017 Win64"
 ```
