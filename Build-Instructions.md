@@ -62,3 +62,13 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 This section will cover building BioGears on MacOS using Xcode and brew package manager
 
 * ### [[Compiling on MacOS 10.13 llvm 9.1 x86_64-apple-darwin17]]
+
+## Android
+This section covers building BioGears for Android on various systems
+
+* ### [[ Cross Compiling BioGears for Android ]]
+
+## IOS 
+This section covers building BioGears for IOS with a focus on Unity Integration
+
+* ### [[ Cross Compiling BioGears for iOS ]]
