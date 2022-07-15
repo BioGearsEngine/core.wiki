@@ -37,7 +37,7 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 	-D CMAKE_PREFIX_PATH="C:/biogears/external/windows" \
 	-D CMAKE_FIND_ROOT_PATH="C:/biogears/install/android" \
 	-D CMAKE_BUILD_TYPE="Release" \
-	-D XERCES_C_transcoder=icu" \
+	-D XERCES_C_transcoder="icu" \
 	-D BG_META_PLATFORM="Android" \
 	-D BG_META_ARCHITECTURE="arm64-v8a" \
 	-D BG_META_CONFIGURATION="rel" \
