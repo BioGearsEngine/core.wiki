@@ -5,6 +5,14 @@ Cross compilation of Native C++ Libraries is an intermediate to expert skill tha
 
 Instead this documentation focuses on the creation of Architecture appropriate binaries for libBioGears and its dependencies using the toolchain and compilers provided by the Android NDK.  This documentation will call out specific versions of the Android NDK that were tested against the instructions. While other versions of the NDK should be able to compile BioGears for Android correctly, they are untested and may require additional instructional as compiler versions and header storage with in the NDK change over time. Additionally, methods of using CMake with the NDK are improving with each release and may be different then the NDKs referenced in these instructions. That said the NDK versions referenced in these instructions should provide compatible binaries for all Android phones up to 2022.
 
-** Warning: This documentation is intended for those failure with concepts of C++ and Mobile development. It assumes you are capable of setting up your own build environments and makes assumptions about your ability to manage your personal environment variables.  This documentation is open source and does accept contributions to improve clarity **
+**Warning**: _This documentation is intended for those failure with concepts of C++ and Mobile development. It assumes you are capable of setting up your own build environments and makes assumptions about your ability to manage your personal environment variables.  This documentation is open source and does accept contributions to improve clarity_
 
 ## Requirements 
+
+* Android NDK - android-ndk-r17c - Last GCC Release / Last gnustl release
+* Android SDK - API Level 29 / 30 
+
+
+## Meta Build Scripts
+
+For this documentation I will be referring to the BioGears MetaBuild CMakeLists.txt. The purpose of this file is to simplify gathering of all the required third party libraries needed to make a cross compilation.  The script is attached to this documentation
