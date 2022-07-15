@@ -88,3 +88,15 @@ For each project you will need to configure a CMake by specifying the android-to
           -D CMAKE_INSTALL_PREFIX:/PATH/TO/INSTALL/DIRECTORY
 ```
 
+## Verifying your Build
+Verifying your build is simpliest on 
+
+##Other warnings
+The Android DLL loader can be problematic. There are multiple ways to manually load DLLs in memory in your executable. Refer to `System.loadLibrary(String library); `  for additional information, but remember that order of these loadLIbrary calls maters and can avoid errors. If your app crashes while loading DLLs you can refer to logcat for more information, but the usual resolution is to load the dlls in the same order as compiled. Typically
+
+1. icu
+2. xerces_c
+3. libbiogears_cdm
+4. libbiogears_io
+5. libbiogears
+
