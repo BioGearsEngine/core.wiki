@@ -15,4 +15,6 @@ Instead this documentation focuses on the creation of Architecture appropriate b
 
 ## Meta Build Scripts
 
+[CMakeLists.txt](https://github.com/BioGearsEngine/core/files/9123020/CMakeLists.txt)
+
 For this documentation I will be referring to the BioGears MetaBuild CMakeLists.txt. The purpose of this file is to simplify gathering of all the required third party libraries needed to make a cross compilation.  The script is attached to this documentation
