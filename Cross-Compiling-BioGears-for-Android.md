@@ -24,15 +24,15 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 ```shell
  cmake -G Unix Makefiles"  \
 	-B "C:/biogears\build-android" \
-	" -S " C:/biogears \
-	" -D CMAKE_BUILD_TYPE=Release" \ 
+	" -S "C:/biogears" \
+	" -D CMAKE_BUILD_TYPE="Release" \ 
 	" -D CMAKE_MAKE_PROGRAM="C:/Program Files/Kitware/CMake/cmake.exe"
 	" -D CMAKE_TOOLCHAIN_FILE="%NDK_HOME%\build/cmake/" \
-	" -D ANDROID_STL=gnustl_shared" \
-	" -D ANDROID_CPP_FEATURES='rtti;exceptions'" \
+	" -D ANDROID_STL="gnustl_shared" \
+	" -D ANDROID_CPP_FEATURES='rtti;exceptions' \
 	" -D ANDROID_ABI="arm64-v8a" \
-        " -DANDROID_ARM_NEON=ON" \
-	" -D ANDROID_PLATFORM=\"android-24\"" \
+        " -DANDROID_ARM_NEON="ON" \
+	" -D ANDROID_PLATFORM="android-24" \
 	" -D CMAKE_INSTALL_PREFIX="C:/biogears/install/android" \
 	" -D CMAKE_PREFIX_PATH="C:/biogears/external/windows" \
 	" -D CMAKE_FIND_ROOT_PATH=""C:/biogears/install/android" \
