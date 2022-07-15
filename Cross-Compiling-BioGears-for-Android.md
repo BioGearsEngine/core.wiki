@@ -23,23 +23,23 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 
 ```shell
  cmake -G Unix Makefiles"  \
-	-B "C:\biogears\build-android" \
-	" -S " + ThirdpartySourceDir \
+	-B "C:/biogears\build-android" \
+	" -S " C:/biogears \
 	" -D CMAKE_BUILD_TYPE=Release" \ 
-	" -D CMAKE_MAKE_PROGRAM=" + cmake_make_program \
-	" -D CMAKE_TOOLCHAIN_FILE=" + android_toolchain_file \
+	" -D CMAKE_MAKE_PROGRAM="C:/Program Files/Kitware/CMake/cmake.exe"
+	" -D CMAKE_TOOLCHAIN_FILE="%NDK_HOME%\build/cmake/" \
 	" -D ANDROID_STL=gnustl_shared" \
 	" -D ANDROID_CPP_FEATURES='rtti;exceptions'" \
 	" -D ANDROID_ABI="arm64-v8a" \
         " -DANDROID_ARM_NEON=ON" \
 	" -D ANDROID_PLATFORM=\"android-24\"" \
-	" -D CMAKE_INSTALL_PREFIX=" + config.install_path \
-	" -D CMAKE_PREFIX_PATH=" + config.native_path \
-	" -D CMAKE_FIND_ROOT_PATH=" + config.install_path \
-	" -D CMAKE_BUILD_TYPE=" + ((config.configuration == "rel") ? "Release" : "RelWithDebInfo") \
+	" -D CMAKE_INSTALL_PREFIX="C:/biogears/install/android" \
+	" -D CMAKE_PREFIX_PATH="C:/biogears/external/windows" \
+	" -D CMAKE_FIND_ROOT_PATH=""C:/biogears/install/android" \
+	" -D CMAKE_BUILD_TYPE="Release" \
 	" -D XERCES_C_transcoder=icu" \
-	" -D BG_META_PLATFORM=" + config.platform \
-	" -D BG_META_ARCHITECTURE=" + config.architecture \
-	" -D BG_META_CONFIGURATION=" + config.configuration \
-	" -D NATIVE_CODE_GENERATOR="Visual Studio 15 2017 Win64"
+	" -D BG_META_PLATFORM="Android" \
+	" -D BG_META_ARCHITECTURE="arm64-v8a" \
+	" -D BG_META_CONFIGURATION="rel" \
+	" -D NATIVE_CODE_GENERATOR="Visual Studio 17 2022 Win64"
 ```
