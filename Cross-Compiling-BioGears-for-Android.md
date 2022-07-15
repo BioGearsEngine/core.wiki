@@ -77,8 +77,7 @@ For each project you will need to configure a CMake by specifying the android-to
 
 ```shell
     cmake-G "GNU Makefiles"
-          -D transcoder:STRING=${_safe_find_root} \
-          ${CMAKE_TOOLCHAIN_ARGUMENTS} \
+          -D CMAKE_TOOLCHAIN_FILE:<NDK_ROOT>/build/cmake/android.toolchain.cmake
           -D ANDROID_STL:gnustl_shared \
 	  -D ANDROID_CPP_FEATURES:STRING="rtti;exceptions" \
           -D ANDROID_ABI:arm64-v8a \
