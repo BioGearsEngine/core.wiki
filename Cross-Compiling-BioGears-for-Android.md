@@ -22,7 +22,7 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 ### Example Use
 
 ```shell
- cmake -G Unix Makefiles"  \
+ cmake -G "Unix Makefiles"  \
 	-B "C:/biogears\build-android" \
 	" -S "C:/biogears" \
 	" -D CMAKE_BUILD_TYPE="Release" \ 
