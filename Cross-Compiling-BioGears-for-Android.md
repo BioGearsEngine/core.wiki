@@ -21,8 +21,8 @@ For this documentation I will be referring to the BioGears MetaBuild CMakeLists.
 
 ### Example Use
 
-```
- " -G \"Unix Makefiles\"" +
+```shell
+ cmake -G \"Unix Makefiles\"" +
 						" -B " + config.build_path +
 						" -S " + ThirdpartySourceDir +
 						" -D CMAKE_BUILD_TYPE=Release" +
