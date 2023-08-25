@@ -3,7 +3,7 @@ Building on Windows requires installation of the following packages
 | Package | URL  |
 |---|---|
 |Visual Studio 2019| [Community](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) 
-|CMake Latest | (https://github.com/Kitware/CMake/releases/)|
+|CMake Latest |  https://cmake.org/download/ |
 
 *Installing Visual Studio*
 
