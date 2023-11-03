@@ -59,8 +59,3 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 This section covers building BioGears for Android on various systems
 
 * ### [[ Cross Compiling BioGears for Android ]]
-
-## IOS 
-This section covers building BioGears for IOS with a focus on Unity Integration
-
-* ### [[ Cross Compiling BioGears for iOS ]]
