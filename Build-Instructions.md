@@ -22,16 +22,16 @@ Biogears is tested on the following platforms.
 ### Using CMake
 | Variable | Purpose  | Example |
 |---|---|---|
-|CMAKE_ROOT_FIND_PATH | Search Path for Cross Patform Purposes | /opt/aarch64-sysroot/ |
+|CMAKE_ROOT_FIND_PATH | Search Path for Cross Platform Purposes | /opt/aarch64-sysroot/ |
 |CMAKE_PREFIX_PATH | Search path for CMake packages | /opt/xerces-c;/opt/xsd|
 |CMAKE_INSTALL_PREFIX| Destination of Biogears libraries | C:/Biogears |
-|Biogears_BUILD_JAVATOOLS| Toogle building Java Tools (Deprecated) | ON/OFF |
+|Biogears_BUILD_JAVATOOLS| Toggle building Java Tools (Deprecated) | ON/OFF |
 |Biogears_BUILD_HOWTOS| Toggle the building of SDK Examples | ON/OFF |
 
-It should be noted that the backslash '/' character is often used as an escape character in most shells. For this reason CMake prefers to receive all paths even on windows with foward-slashes '/'  In these examples all paths are written as backslashes, but you may want to write them with fowardslashes to avoid any complications.
+It should be noted that the backslash '/' character is often used as an escape character in most shells. For this reason CMake prefers to receive all paths even on windows with forward-slashes '/'  In these examples all paths are written as backslashes, but you may want to write them with forward slashes to avoid any complications.
 
 # System Requirements
-Biogears is a fairly large code base. We are always working on ways to optimize the code both in terms of performance and compilation time, but just by the nature of the beast you should use a very modern machine to compile it.  Using parallel compilation of 8 cores compilation can be as low as ten minutes, but compilation with a single core can take hours.  Additionally, the codebase encourages function interlining which can require a great deal of memory to process. Parallel builds using GCC Regularlly require near 8GB of ram so be prepared. We suggest the following minimum requirements. 
+Biogears is a fairly large code base. We are always working on ways to optimize the code both in terms of performance and compilation time, but just by the nature of the beast you should use a very modern machine to compile it.  Using parallel compilation of 8 cores compilation can be as low as ten minutes, but compilation with a single core can take hours.  Additionally, the codebase encourages function interlining which can require a great deal of memory to process. Parallel builds using GCC Regularly require near 8GB of ram so be prepared. We suggest the following minimum requirements. 
 
 <table>
 <tr><th>Part</th><th>Suggestion</th></tr>
