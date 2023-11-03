@@ -11,7 +11,7 @@ BioGears requires the following libraries to compile.  The specific versions lis
 |  eigen | 3.3.4  |  2017-12-29 | https://gitlab.com/libeigen/eigen/)   |
 |  xerces-c |   3.2.3 | 2018-09-19 | https://xerces.apache.org/xerces-c/build-3.html  |
 |  xsd | 4.0  |  2014-07-22 | https://www.codesynthesis.com/download/xsd/)  |
-|dirent.h  | | [toronkko/dirent](https://github.com/tronkko/dirent/) |
+|dirent.h  | | | [toronkko/dirent](https://github.com/tronkko/dirent/) |
 
 ### Platforms
 Biogears is tested on the following platforms.
