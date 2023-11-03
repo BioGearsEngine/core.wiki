@@ -16,10 +16,8 @@ BioGears requires the following libraries to compile.  The specific versions lis
 ### Platforms
 Biogears is tested on the following platforms.
     windows-vc17-md-x64
-    windows-vc16-md-x64
     linux-gcc-core2_64
     linux-gcc-aarch64
-    macos-llvm-yosemite
 
 ### Using CMake
 | Variable | Purpose  | Example |
@@ -48,7 +46,6 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 </table>
 
 ## Windows
-* ### [[Compiling on Visual Studio 2019 Win64]]
 * ### [[Compiling on Visual Studio 2022 Win64]]
 
 ## Linux
@@ -57,11 +54,6 @@ This section will cover building Biogears for AMD64 architectures and cross comp
 * ### [[Compiling on Ubuntu 20.04 gcc-9 x86_64]]
 * ### [[Compiling on Ubuntu 20.04 gcc-9 aarch64 ]]
 * ### [[Compiling on Ubuntu 20.04 gcc-9 armhf]]
-
-## MacOS 
-This section will cover building BioGears on MacOS using Xcode and brew package manager
-
-* ### [[Compiling on MacOS 10.13 llvm 9.1 x86_64-apple-darwin17]]
 
 ## Android
 This section covers building BioGears for Android on various systems
