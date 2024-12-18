@@ -81,6 +81,8 @@ XSD is shipped as a binary solution. To simplify the install
 * copy xsd-4.0.0-i686-windows/bin to C:/biogears/external 
 * copy xsd-4.0.0-i686-windows/libxsd/xsd C:/biogears/external/include
 
+XSD also requires CMake to find Xerces-C. Multiple names for the Xerces-C library are accepted, but some versions will not have an accepted name. To avoid errors in building, find the xerces*.lib file in C:/biogears/external/lib and change the name to "xerces-c.lib".
+
 **Building Biogears Core**
 Biogears is a source based distribution.  You can pull it from [github](https://github.com/biogearsengine/core). Assuming you want to store your source tree in C:/biogears
 
