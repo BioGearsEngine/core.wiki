@@ -60,4 +60,4 @@ This section covers building BioGears for Android on various systems
 * ### [[ Cross Compiling BioGears for Android ]]
 
 ## MacOS
-* ### [[Compiling on MacOs]]
+* ### [[Compiling on MacOS 10.13 llvm 9.1 x86_64 apple darwin17]]
