@@ -1,7 +1,7 @@
 ## Warning 
 Due to the specification of the ARM embedded application binary interface (EABI).  ARM is unable to allow an exported template specification to appear in more then one compilation unit. You can find more information at [[1](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=608029)][[2](https://sourceware.org/bugzilla/show_bug.cgi?id=23304)]
 
-To work around this issue you will need to pass theadditional DEFINE of **XSD_NO_EXPORT** to all compilation units in the BioGears code base. We have patched BioGears to do this automatically if the value of CMAKE_SYSTEM_PROCESSOR is armv8. If you are targeting another arm processor format in your CMAKE_TOOLCHAIN_FILE you will need to set the value of CMAKE_C_FLAGS and CMAKE_CXX_FLAGS manually to ensure that XSD_NO_EXPORT is defined. or at the end of your compilation you will see a message like the following.
+To work around this issue you will need to pass the additional DEFINE of **XSD_NO_EXPORT** to all compilation units in the BioGears code base. We have patched BioGears to do this automatically if the value of CMAKE_SYSTEM_PROCESSOR is armv8. If you are targeting another arm processor format in your CMAKE_TOOLCHAIN_FILE you will need to set the value of CMAKE_C_FLAGS and CMAKE_CXX_FLAGS manually to ensure that XSD_NO_EXPORT is defined. or at the end of your compilation you will see a message like the following.
 
 ## Note
 Keeping track of mirrors for external projects is almost impossible for small projects. 
