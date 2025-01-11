@@ -51,11 +51,13 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 ## Linux
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
 
-* ### [[Compiling on Ubuntu 20.04 gcc-9 x86_64]]
-* ### [[Compiling on Ubuntu 20.04 gcc-9 aarch64 ]]
-* ### [[Compiling on Ubuntu 20.04 gcc-9 armhf]]
+* ### [[Compiling on Ubuntu 22.04 gcc-9 x86_64]]
+* ### [[Compiling on Ubuntu 22.04 gcc-9 aarch64 ]]
 
 ## Android
 This section covers building BioGears for Android on various systems
 
 * ### [[ Cross Compiling BioGears for Android ]]
+
+## MacOS
+* ### [[Compiling on MacOs]]
