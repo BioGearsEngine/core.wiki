@@ -52,7 +52,7 @@ Biogears is a fairly large code base. We are always working on ways to optimize 
 This section will cover building Biogears for AMD64 architectures and cross compiling to arm variants. 
 
 * ### [[Compiling on Ubuntu 22.04 gcc-9 x86_64]]
-* ### [[Compiling on Ubuntu 22.04 gcc-9 aarch64 ]]
+* ### [[Compiling on Ubuntu 22.04 gcc-9 arm8]]
 
 ## Android
 This section covers building BioGears for Android on various systems
