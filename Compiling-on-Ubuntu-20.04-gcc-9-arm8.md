@@ -1,7 +1,10 @@
 ## Warning 
 Due to the specification of the ARM embedded application binary interface (EABI).  ARM is unable to allow an exported template specification to appear in more then one compilation unit. You can find more information at [[1](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=608029)][[2](https://sourceware.org/bugzilla/show_bug.cgi?id=23304)]
 
-To work around this issue you will need to pass theadditional DEFINE of **XSD_NO_EXPORT** to all compilation units in the BioGears code base. We have patched BioGears to do this automatically if the value of CMAKE_SYSTEM_PROCESSOR is armv7-a. If you are targeting another arm processor format in your CMAKE_TOOLCHAIN_FILE you will need to set the value of CMAKE_C_FLAGS and CMAKE_CXX_FLAGS manually to ensure that XSD_NO_EXPORT is defined. or at the end of your compilation you will see a message like the following.
+To work around this issue you will need to pass theadditional DEFINE of **XSD_NO_EXPORT** to all compilation units in the BioGears code base. We have patched BioGears to do this automatically if the value of CMAKE_SYSTEM_PROCESSOR is armv8. If you are targeting another arm processor format in your CMAKE_TOOLCHAIN_FILE you will need to set the value of CMAKE_C_FLAGS and CMAKE_CXX_FLAGS manually to ensure that XSD_NO_EXPORT is defined. or at the end of your compilation you will see a message like the following.
+
+## Note
+Keeping track of mirrors for external projects is almost impossible for small projects. 
 
 ```
 IntegerList.o:(.data.rel.ro+0x1c): multiple definition of `typeinfo for
@@ -15,30 +18,30 @@ Makefile:32: recipe for target 'libbiogears_cdm.so' failed
 make: *** [libbiogears_cdm.so] Error 1
 ```
 ## System Dependencies 
-These instructions depend on  having completed the x86_64 dependency list. 
+These instructions depend on  having completed the x86_64 dependency list. If any URLs do not resolve refer to the upstream projects main website or source repository page.  
 
 |package|
 |----|
 |build-essential|
-|g++-arm-linux-gnuabihf|
+|g++-aarch64-linux-gnu|
 
 ```
-  sudo apt-get install g++-arm-linux-gnueabihf
+  sudo apt-get install g++-aarch64-linux
 ```
 ## Cross compiling in CMake
 Cross compiling in CMake is fairly simple.  Most problems can be solved by making a short toolchain file which is handed to cmake on the first pass of configuration. If you forget this toolchain file you will need to delete the build directory and start from over.  The contents of our example toolchain file are below 
 
-arm-linux-gnueabihf-gcc-9
+aarch64-linux-gcc-9
 ```
 # the name of the target operating system
 set(CMAKE_SYSTEM_NAME Linux)
 set(CMAKE_GENERATOR "GNU Makefiles")
-set(CMAKE_SYSTEM_PROCESSOR "armv7-a")
+set( "armv8")
 # which compilers to use for C and C++
-set(CMAKE_C_COMPILER arm-linux-gnueabihf-gcc-9)
-set(CMAKE_C_FLAGS "-march=armv7-a -mfpu=neon-vfpv4  --std=c11 -fPIC")
-set(CMAKE_CXX_COMPILER arm-linux-gnueabihf-g++-7)
-set(CMAKE_CXX_FLAGS "-march=armv7-a -mfpu=neon-vfpv4  --std=c++14 -fPIC")
+set(CMAKE_C_COMPILER aarch64-linux-gcc-9)
+set(CMAKE_C_FLAGS "-march=armv8 --std=c11 -fPIC")
+set(CMAKE_CXX_COMPILER aarch64-linux-g++-9)
+set(CMAKE_CXX_FLAGS "-march=armv8 --std=c++20 -fPIC")
 
 set(CMAKE_FIND_ROOT_PATH_MODE_PROGRAM NEVER)
 set(CMAKE_FIND_ROOT_PATH_MODE_LIBRARY ONLY)
@@ -49,7 +52,7 @@ set(CMAKE_FIND_ROOT_PATH_MODE_PACKAGE ONLY)
 
 Based on your arm target you may need to modify the march flags. Toolchains files are very specific to your exact development board, sysroot, and cross compilers. Feel free to adjust yours accordingly.  This example targets a ARMv8-A bord like a Cortex-A57
 
-for all examples bellow  we will assume you have named your toolchain file arm-linux-gnueabihf-gcc-9 and placed in in /opt/biogears/toolchains/.  You can however place this file anywhere you want named anything you prefer, you will simply need to adjust your cmake commands accordingly.
+for all examples bellow  we will assume you have named your toolchain file aarch64-linux-gcc-9 and placed in in /opt/biogears/toolchains/.  You can however place this file anywhere you want named anything you prefer, you will simply need to adjust your cmake commands accordingly.
 
 ## External Libraries
 Each entry in this list is written as though you are starting from your home directory or a common development folder. for instance /opt/biogears/sources/
@@ -61,7 +64,7 @@ wget https://gitlab.com/libeigen/eigen/-/archive/3.3.4/eigen-3.3.4.tar.gz
 tar -xf 3.3.4.tar.gz
 cd eigen-eigen-5a0156e40feb
 mkdir build-arm ; cd build-arm
-cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-9 \
+cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gcc-9 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_arm \
                 ..
 ninja install
@@ -74,7 +77,7 @@ wget https://archive.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.1.tar.bz2
 tar -xf xerces-c-3.2.1.tar.gz
 cd xerces-c-3.2.1
 mkdir build-arm ; cd build-arm
-cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-9 \
+cmake -G Ninja -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gcc-9 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/external_arm \
                -DCMAKE_BUILD_TYPE=Release \
                ..
@@ -110,7 +113,7 @@ git clone https://github.com/BioGearsEngine/core.git core
 cd core
 mkdir build-arm; cd build-arm
 cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release \
-               -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/arm-linux-gnueabihf-gcc-9 \
+               -DCMAKE_TOOLCHAIN_FILE=/opt/biogears/toolchains/aarch64-linux-gcc-9 \
                -DCMAKE_INSTALL_PREFIX=/opt/biogears/usr \
                -DCMAKE_PREFIX_PATH=/opt/biogears/external \
                -DCMAKE_FIND_ROOT_PATH=/opt/biogears/external_arm \
@@ -120,7 +123,7 @@ cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release \
                ..
 cmake --build . --config Release --target bg-cli
 ```
-*If you are targeting a different ARM processor besides armv7-a with the armeabi then remember to pass to avoid the previously mentioned linker errors 
+*If you are targeting a different ARM processor besides armv8 with the armeabi then remember to pass to avoid the previously mentioned linker errors 
 ```
 -DCMAKE_C_FLAGS=-DXSD_NO_EXPORT \
 -DCMAKE_CXX_FLAGS=-DXSD_NO_EXPORT 
